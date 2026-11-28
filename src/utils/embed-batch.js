@@ -12,8 +12,7 @@
 const rv = require('ruvector');
 const fs = require('fs');
 const path = require('path');
-const { extractPdfText, chunkPages } = require('./pdf');
-const { parseMarkdown, chunkText } = require('./markdown');
+const { loadDocumentChunks } = require('./document-chunks');
 
 async function main() {
   const [docsDir, outputPrefix] = process.argv.slice(2);
@@ -36,27 +35,11 @@ async function main() {
 
   for (const filePath of filePaths) {
     const relPath = path.relative(docsDir, filePath);
-    const isMd = filePath.toLowerCase().endsWith('.md');
-
     try {
       const mtime = fs.statSync(filePath).mtimeMs;
-      let chunks, numPages, url = '', title = '';
-
-      if (isMd) {
-        const md = parseMarkdown(filePath);
-        const allText = md.pages.map(p => p.text).join(' ').trim();
-        if (allText.length < 20) { errors++; continue; }
-        chunks = chunkText(allText);
-        numPages = 1;
-        url = md.url || '';
-        title = md.title || '';
-      } else {
-        const pdf = extractPdfText(filePath);
-        const allText = pdf.pages.map(p => p.text).join(' ').trim();
-        if (allText.length < 20) { errors++; continue; }
-        chunks = chunkPages(pdf.pages);
-        numPages = pdf.numPages;
-      }
+      const doc = loadDocumentChunks(filePath, relPath);
+      if (!doc) { errors++; continue; }
+      const { chunks, numPages, url, title } = doc;
 
       for (let j = 0; j < chunks.length; j++) {
         const result = await rv.embed(chunks[j].text);
@@ -67,7 +50,7 @@ async function main() {
           id: `${relPath}::chunk${j}`,
           file: relPath, chunk: j, totalChunks: chunks.length,
           pages: numPages, pageStart: chunks[j].pageStart, pageEnd: chunks[j].pageEnd,
-          preview: chunks[j].text.slice(0, 200), text: chunks[j].text,
+          preview: chunks[j].raw.slice(0, 200), text: chunks[j].text,
           mtime,
         };
         if (url) record.url = url;

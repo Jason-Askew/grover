@@ -3,7 +3,11 @@ const { LLM_API_KEY, LLM_BASE_URL, LLM_MODEL } = require('../config');
 const DEBUG = process.env.GROVER_DEBUG === '1';
 const LLM_TIMEOUT_MS = 60000;
 
-function fetchLLM(messages, stream = true) {
+// Per-model request adjustments learned from API errors. Newer OpenAI models
+// reject `max_tokens` (use `max_completion_tokens`) and non-default temperatures.
+const modelQuirks = new Map();
+
+function fetchLLM(messages, stream = true, opts = {}) {
   if (!LLM_API_KEY) {
     throw new Error('OPENAI_API_KEY not set. Export it: export OPENAI_API_KEY=sk-...');
   }
@@ -11,13 +15,13 @@ function fetchLLM(messages, stream = true) {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), LLM_TIMEOUT_MS);
 
-  const body = {
-    model: LLM_MODEL,
-    messages,
-    stream,
-    temperature: 0.2,
-    max_tokens: 2048,
-  };
+  const model = opts.model || LLM_MODEL;
+  const quirks = modelQuirks.get(model) || {};
+  const body = { model, messages, stream };
+
+  if (!quirks.noTemperature) body.temperature = opts.temperature ?? 0.2;
+  if (quirks.maxCompletionTokens) body.max_completion_tokens = opts.maxTokens || 2048;
+  else body.max_tokens = opts.maxTokens || 2048;
 
   if (stream) {
     body.stream_options = { include_usage: true };
@@ -32,6 +36,37 @@ function fetchLLM(messages, stream = true) {
     body: JSON.stringify(body),
     signal: controller.signal,
   }).finally(() => clearTimeout(timeout));
+}
+
+/**
+ * Send a request, adapting once per rejected parameter (max_tokens, temperature)
+ * and remembering the adjustment for that model.
+ */
+async function requestLLM(messages, stream, opts = {}) {
+  const model = opts.model || LLM_MODEL;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    // Snapshot what this request was sent with: concurrent requests may learn the
+    // same adjustment first, and this one must still retry rather than give up.
+    const sent = { ...(modelQuirks.get(model) || {}) };
+    const response = await fetchLLM(messages, stream, opts);
+    if (response.ok) return response;
+
+    const err = await response.text();
+    let param = null;
+    try { param = JSON.parse(err).error?.param || null; } catch { /* not JSON */ }
+
+    const quirks = { ...(modelQuirks.get(model) || {}) };
+    if (response.status === 400 && param === 'max_tokens' && !sent.maxCompletionTokens) {
+      quirks.maxCompletionTokens = true;
+    } else if (response.status === 400 && param === 'temperature' && !sent.noTemperature) {
+      quirks.noTemperature = true;
+    } else {
+      throw new Error(`LLM API error (${response.status}): ${err.slice(0, 200)}`);
+    }
+    modelQuirks.set(model, quirks);
+    if (DEBUG) console.error(`[debug] Adjusting request for ${model}:`, quirks);
+  }
+  throw new Error(`LLM API error: request for ${model} rejected after parameter adjustments`);
 }
 
 async function streamSSE(response, onToken) {
@@ -83,13 +118,8 @@ async function streamSSE(response, onToken) {
   return { content: fullResponse, usage };
 }
 
-async function callLLM(messages, { stream = true } = {}) {
-  const response = await fetchLLM(messages, stream);
-
-  if (!response.ok) {
-    const err = await response.text();
-    throw new Error(`LLM API error (${response.status}): ${err.slice(0, 200)}`);
-  }
+async function callLLM(messages, { stream = true, model, temperature, maxTokens } = {}) {
+  const response = await requestLLM(messages, stream, { model, temperature, maxTokens });
 
   if (!stream) {
     const data = await response.json();
@@ -101,12 +131,7 @@ async function callLLM(messages, { stream = true } = {}) {
 }
 
 async function callLLMStream(messages, onToken) {
-  const response = await fetchLLM(messages, true);
-
-  if (!response.ok) {
-    const err = await response.text();
-    throw new Error(`LLM API error (${response.status}): ${err.slice(0, 200)}`);
-  }
+  const response = await requestLLM(messages, true);
 
   return streamSSE(response, onToken);
 }

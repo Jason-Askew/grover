@@ -280,6 +280,10 @@ Opens `http://localhost:3000` with:
 
 ```bash
 node grover.js stats
+
+# Evaluate answer quality on a question set (see eval/README.md)
+node grover.js eval run --index ServicesAustralia --label baseline
+node grover.js eval compare eval/results/<a>.json eval/results/<b>.json
 ```
 
 ### Bootstrap from seed dump

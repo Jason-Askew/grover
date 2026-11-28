@@ -17,7 +17,7 @@ async function rewriteQuery(query, memory) {
   const historyText = recent.map(h => `${h.role}: ${h.content}`).join('\n');
 
   try {
-    const rewritten = await callLLM([
+    const { content: rewritten } = await callLLM([
       {
         role: 'system',
         content: `You rewrite follow-up questions into standalone search queries.

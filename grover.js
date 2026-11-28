@@ -48,6 +48,9 @@ switch (cmd) {
   case 'stats':
     require('./src/commands/stats').stats(indexName).catch(console.error);
     break;
+  case 'eval':
+    require('./src/commands/eval').evalCommand(args, indexName).catch(e => { console.error(e); process.exitCode = 1; });
+    break;
   case 'bootstrap':
     require('./src/commands/bootstrap').bootstrap(args[0]).catch(console.error);
     break;
@@ -63,6 +66,7 @@ Commands:
   interactive         Interactive mode — RAG if LLM configured (alias: i)
   serve [port]        Web UI with graph visualization + chat (alias: web)
   stats               Show index and graph statistics
+  eval run|compare    Score RAG answers on a question set (run "eval" for options)
   bootstrap [file]    Restore database from seed dump (default: config/grover-seed.dump)
 
 Options:

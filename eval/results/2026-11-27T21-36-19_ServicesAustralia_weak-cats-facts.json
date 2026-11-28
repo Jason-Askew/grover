@@ -1,0 +1,3545 @@
+{
+  "id": "2026-11-27T21-36-19_ServicesAustralia_weak-cats-facts",
+  "startedAt": "2026-11-27T21:36:19.130Z",
+  "finishedAt": "2026-11-27T21:37:17.982Z",
+  "config": {
+    "index": "ServicesAustralia",
+    "questionsFile": "eval/questions/ServicesAustralia.jsonl",
+    "k": 8,
+    "graph": true,
+    "model": "gpt-4o-mini",
+    "judgeModel": "gpt-5.4",
+    "baseUrl": "https://api.openai.com/v1",
+    "git": {
+      "commit": "39ce336",
+      "dirty": true
+    },
+    "filters": {
+      "ids": [
+        "sa-023",
+        "sa-024",
+        "sa-025",
+        "sa-026",
+        "sa-027",
+        "sa-028",
+        "sa-029",
+        "sa-030",
+        "sa-042",
+        "sa-043",
+        "sa-044",
+        "sa-045",
+        "sa-046",
+        "sa-123",
+        "sa-124",
+        "sa-125",
+        "sa-126",
+        "sa-127",
+        "sa-128",
+        "sa-129",
+        "sa-130",
+        "sa-131",
+        "sa-132",
+        "sa-133",
+        "sa-134",
+        "sa-135"
+      ],
+      "category": null,
+      "limit": null
+    }
+  },
+  "summary": {
+    "questions": 26,
+    "errors": 0,
+    "quality": 3.538461538461539,
+    "contextSufficiency": 2.5384615384615383,
+    "faithfulness": 3.576923076923077,
+    "relevance": 4.615384615384615,
+    "completeness": 2.423076923076923,
+    "abstainRate": 0.038461538461538464,
+    "unsupportedClaimsPerAnswer": 2.1538461538461537,
+    "citationRate": 0.9230769230769231,
+    "invalidCitations": 0,
+    "factRecall": 0.2692307692307693,
+    "factQuestions": 26,
+    "retrievalHitRate": 0.6538461538461539,
+    "retrievalMRR": 0.39459706959706964,
+    "retrievalQuestions": 26,
+    "latencyP50Ms": 4403,
+    "latencyP95Ms": 7559,
+    "answerTokens": 59808,
+    "judgeTokens": 77528
+  },
+  "results": [
+    {
+      "id": "sa-023",
+      "category": "Family Tax Benefit",
+      "question": "Who can get Family Tax Benefit?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "general/top-payments-for-growing-up.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/top-payments-for-school.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/top-payments-for-growing-up.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/top-payments-for-school.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/family-tax-benefit.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/who-can-get-family-tax-benefit.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/single-income-family-supplement.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/who-can-get-single-income-family-supplement.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "To be eligible for Family Tax Benefit (FTB), you must meet certain criteria. There are two parts to FTB: Part A and Part B.\n\n### Family Tax Benefit Part A Eligibility\nYou may be eligible for FTB Part A if you:\n- Care for a dependent child or a full-time secondary student aged 16 to 19 who isn’t receiving a pension, payment, or benefit like Youth Allowance.\n- Care for the child for at least 35% of the time.\n- Meet an income test based on your family's adjusted taxable income.\n\n### Family Tax Benefit Part B Eligibility\nFTB Part B is available for families in various circumstances, and eligibility is also determined by income and family structure.\n\n### Additional Requirements\nYou must also meet certain residence rules to qualify for both FTB Part A and Part B. If you do not qualify for FTB, you may be eligible for other payments [Source 6][Source 5].\n\nFor more detailed information on eligibility and how to claim, you can refer to the relevant sections on the Services Australia website.",
+      "latencyMs": {
+        "retrieve": 1084,
+        "generate": 4037,
+        "total": 5121
+      },
+      "usage": {
+        "prompt_tokens": 2155,
+        "completion_tokens": 216,
+        "total_tokens": 2371,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          5,
+          6
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": true,
+        "recall": 0.3333333333333333,
+        "firstRank": 6,
+        "reciprocalRank": 0.16666666666666666
+      },
+      "judge": {
+        "contextSufficiency": 3,
+        "faithfulness": 4,
+        "relevance": 5,
+        "completeness": 3,
+        "abstained": false,
+        "unsupportedClaims": [
+          "FTB Part A eligibility is based on your family's adjusted taxable income (sources only say adjusted taxable income is used to decide if you can get FTB generally, and mention an income test separately)"
+        ],
+        "factRecall": 0.2,
+        "facts": [
+          {
+            "fact": "FTB has two parts: Part A is paid per child, and Part B is for single parents, grandparent carers, or members of a couple with one main income.",
+            "covered": false
+          },
+          {
+            "fact": "FTB Part A: you may be eligible if you care for a dependent child aged 0 to 15, or aged 16 to 19 who meets the study requirements.",
+            "covered": false
+          },
+          {
+            "fact": "FTB Part B: a member of a couple with one main income caring for a dependent child under 13, or a single parent or grandparent carer caring for a dependent child under 18 (16 to 18 year olds must meet study requirements).",
+            "covered": false
+          },
+          {
+            "fact": "For both parts you must meet an income test and residence rules, and care for the child at least 35% of the time.",
+            "covered": false
+          },
+          {
+            "fact": "Adjusted taxable income is used to decide if you can get FTB.",
+            "covered": true
+          }
+        ],
+        "rationale": "The answer is relevant and mostly grounded in the retrieved material, but it omits key eligibility specifics, especially the concrete Part B categories and age conditions. It also slightly overstates source support by tying adjusted taxable income specifically to Part A when the sources state that more generally for FTB.",
+        "usage": {
+          "prompt_tokens": 2729,
+          "completion_tokens": 338,
+          "total_tokens": 3067,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 4
+    },
+    {
+      "id": "sa-024",
+      "category": "Family Tax Benefit",
+      "question": "What is the difference between FTB Part A and Part B?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "payments/income-test-for-family-tax-benefit-part-b.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/payment-options-for-newborn-upfront-payment-and-newborn-supplement.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/how-much-family-tax-benefit-you-can-get.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/who-can-get-family-tax-benefit.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/payment-rates-for-energy-supplement-family-tax-benefit-ftb.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/ftb-part-multiple-birth-allowance.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/family-tax-benefit-part-payment-rates.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/what-happens-if-we-update-your-child-support-assessment-while-you-get-ftb-part.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "Family Tax Benefit (FTB) Part A and Part B are both payments designed to assist families, but they cater to different circumstances and eligibility criteria.\n\n### FTB Part A\n- **Eligibility**: FTB Part A is available to families with dependent children. It is paid per child, and the amount depends on the family's circumstances, including the number of children and their ages.\n- **Payment Calculation**: The payment rate is determined by the family's adjusted taxable income and is subject to an income test. Families must keep their income estimates up to date to ensure they receive the correct amount [Source 4][Source 7].\n\n### FTB Part B\n- **Eligibility**: FTB Part B is specifically for single parents, grandparent carers, or couples where one parent earns a significantly higher income than the other. It is designed to provide additional support to families with one main income earner [Source 1][Source 4].\n- **Payment Calculation**: Like FTB Part A, FTB Part B is also subject to an income test, but it is aimed at families with a single income or those who are single parents or carers [Source 3].\n\nIn summary, FTB Part A is for all families with children, while FTB Part B is targeted at single parents or families with one main income.",
+      "latencyMs": {
+        "retrieve": 1613,
+        "generate": 4244,
+        "total": 5857
+      },
+      "usage": {
+        "prompt_tokens": 2114,
+        "completion_tokens": 268,
+        "total_tokens": 2382,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          1,
+          3,
+          4,
+          7
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": true,
+        "recall": 0.3333333333333333,
+        "firstRank": 7,
+        "reciprocalRank": 0.14285714285714285
+      },
+      "judge": {
+        "contextSufficiency": 3,
+        "faithfulness": 3,
+        "relevance": 5,
+        "completeness": 3,
+        "abstained": false,
+        "unsupportedClaims": [
+          "FTB Part B is for couples where one parent earns a significantly higher income than the other.",
+          "FTB Part B payment calculation is supported by Source 3; Source 3 does not provide that information.",
+          "FTB Part A is for all families with children."
+        ],
+        "factRecall": 0.2,
+        "facts": [
+          {
+            "fact": "FTB Part A is paid per (eligible) child and the amount depends on the family's circumstances, including the ages and number of children.",
+            "covered": true
+          },
+          {
+            "fact": "FTB Part B is paid per family and the amount depends on the age of the youngest child and income.",
+            "covered": false
+          },
+          {
+            "fact": "Part B is for single parents, grandparent carers, or couples with one main income (couples only while the youngest child is under 13).",
+            "covered": false
+          },
+          {
+            "fact": "Part A maximum rate is $227.36 per child per fortnight (0 to 12) or $295.82 (13 to 15, or 16 to 19 meeting study requirements); Part B maximum is $193.34 per family per fortnight (youngest 0 to 4) or $134.96 (youngest 5 to 18).",
+            "covered": false
+          },
+          {
+            "fact": "Part A uses a family adjusted taxable income test; Part B for couples uses a 2 part income test (primary earner must earn $120,007 or less, then the payment is worked out using the secondary earner's income).",
+            "covered": false
+          }
+        ],
+        "rationale": "The answer is on-topic and captures the broad distinction between Part A and Part B, but it omits key differences such as Part B being paid per family, youngest-child/age conditions, and specific income-test details. It also makes a few unsupported or overbroad claims, including describing Part A as for all families with children and citing Source 3 for Part B calculation details that are not present there.",
+        "usage": {
+          "prompt_tokens": 2778,
+          "completion_tokens": 416,
+          "total_tokens": 3194,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 3.6666666666666665
+    },
+    {
+      "id": "sa-025",
+      "category": "Family Tax Benefit",
+      "question": "How does the income test work for Family Tax Benefit Part A?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "payments/income-test-for-family-tax-benefit-part.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-12--co029-2601.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-03--co029-2503.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/family-tax-benefit-part-b-payment-rates.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/family-tax-benefit-part-payment-rates.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/top-payments-for-working.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/family-tax-benefit-part-eligibility.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/who-can-get-family-tax-benefit.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "The income test for Family Tax Benefit (FTB) Part A determines the amount of benefit you can receive based on your family's income. Here’s how it works:\n\n1. **Income Thresholds**:\n   - If your family's income is **$66,722 or less**, you may be eligible for the maximum rate of FTB Part A.\n   - If your income is between **$66,722 and $118,771**, the amount of FTB Part A you receive will be reduced.\n   - If your income is **over $118,771**, you will not be eligible for FTB Part A.\n\n2. **Income Support Payment**:\n   - You may receive the maximum rate of FTB Part A if you or your partner are receiving an income support payment, as long as that payment does not reduce to zero due to employment income [Source 1].\n\n3. **Additional Considerations**:\n   - The income test may also consider the Maintenance Income Test, which could further affect your eligibility and payment amount [Source 1].\n\nOverall, your adjusted taxable income is used to assess your eligibility and the rate of payment for FTB Part A, and it is important to keep your family income estimate up to date to ensure you receive the correct amount [Source 5].",
+      "latencyMs": {
+        "retrieve": 1495,
+        "generate": 4368,
+        "total": 5863
+      },
+      "usage": {
+        "prompt_tokens": 2306,
+        "completion_tokens": 260,
+        "total_tokens": 2566,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          1,
+          5
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": true,
+        "recall": 1,
+        "firstRank": 1,
+        "reciprocalRank": 1
+      },
+      "judge": {
+        "contextSufficiency": 2,
+        "faithfulness": 3,
+        "relevance": 5,
+        "completeness": 2,
+        "abstained": false,
+        "unsupportedClaims": [
+          "If family income is between $66,722 and $118,771, the amount of FTB Part A you receive will be reduced.",
+          "If your income is over $118,771, you will not be eligible for FTB Part A."
+        ],
+        "factRecall": 0.2,
+        "facts": [
+          {
+            "fact": "You may get the maximum rate of FTB Part A if your family's adjusted taxable income is $66,722 or less, or if you or your partner get an income support payment.",
+            "covered": true
+          },
+          {
+            "fact": "If family income is between $66,722 and $118,771, FTB Part A reduces by 20 cents for each dollar over $66,722, stopping at the base rate.",
+            "covered": false
+          },
+          {
+            "fact": "If family income is over $118,771, FTB Part A reduces by 30 cents for each dollar over $118,771 until the payment is nil.",
+            "covered": false
+          },
+          {
+            "fact": "The Maintenance Income Test may also apply: child support/spousal maintenance above the Maintenance Income Free Area ($2,003.85 for a single parent or member of a couple receiving maintenance) reduces FTB Part A by 50 cents per dollar, down to the base rate.",
+            "covered": false
+          },
+          {
+            "fact": "To get the FTB Part A supplement, family adjusted taxable income must be $80,000 or less.",
+            "covered": false
+          }
+        ],
+        "rationale": "The retrieved sources only provide headings for most of the key income-test details, so they are insufficient to fully answer the question. The answer stays on topic, but it overstates the effect of income over $118,771 and omits the reduction rates, maintenance income details, and supplement test.",
+        "usage": {
+          "prompt_tokens": 2945,
+          "completion_tokens": 370,
+          "total_tokens": 3315,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 3.3333333333333335
+    },
+    {
+      "id": "sa-026",
+      "category": "Family Tax Benefit",
+      "question": "How does the income test work for Family Tax Benefit Part B?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "payments/family-tax-benefit-part-b-payment-rates.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-03--co029-2503.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-12--co029-2601.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/income-test-for-family-tax-benefit-part.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/income-test-for-family-tax-benefit-part-b.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/family-tax-benefit-part-eligibility.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/who-can-get-family-tax-benefit.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/family-tax-benefit-part-payment-rates.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "The income test for Family Tax Benefit (FTB) Part B is designed to determine eligibility and the payment rate based on your family's income. Here are the key points regarding the income test:\n\n1. **Eligibility**: FTB Part B is available for single parents or carers and some partnered families. To qualify, you must meet a two-part income test.\n\n2. **Income Assessment**: The income test considers your adjusted taxable income. This includes income from various sources, and you must keep your family income estimate up to date to ensure the correct payment amount is received.\n\n3. **Care Responsibilities**: If you share caring responsibilities for a child, your percentage of care will be taken into account when calculating your payment rate.\n\n4. **Income Thresholds**: Specific income thresholds apply, but the exact figures are not detailed in the provided sources. Generally, the amount of FTB Part B you receive will decrease as your income increases beyond certain limits.\n\nFor more detailed information about the specific income thresholds and how they apply to different family situations, you may need to refer to additional resources or the Services Australia website [Source 5].",
+      "latencyMs": {
+        "retrieve": 1308,
+        "generate": 4084,
+        "total": 5392
+      },
+      "usage": {
+        "prompt_tokens": 2333,
+        "completion_tokens": 228,
+        "total_tokens": 2561,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          5
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": true,
+        "recall": 1,
+        "firstRank": 5,
+        "reciprocalRank": 0.2
+      },
+      "judge": {
+        "contextSufficiency": 2,
+        "faithfulness": 4,
+        "relevance": 5,
+        "completeness": 2,
+        "abstained": false,
+        "unsupportedClaims": [
+          "The income test is designed to determine both eligibility and payment rate based on your family's income.",
+          "The amount of FTB Part B you receive will decrease as your income increases beyond certain limits."
+        ],
+        "factRecall": 0,
+        "facts": [
+          {
+            "fact": "Single parents/carers get the maximum rate of FTB Part B if their adjusted taxable income is $120,007 or less, and are not eligible if it is more than $120,007.",
+            "covered": false
+          },
+          {
+            "fact": "Couples (partnered parents/carers, only if the youngest child is under 13) face a 2 part income test: the primary (higher) earner must earn $120,007 or less.",
+            "covered": false
+          },
+          {
+            "fact": "The secondary (lower) earner can earn up to $6,935 a year before it affects FTB Part B; payments reduce by 20 cents for each dollar above $6,935.",
+            "covered": false
+          },
+          {
+            "fact": "Some FTB Part B is still payable if the secondary earner's income is below $34,438 a year (youngest child under 5) or $26,828 a year (youngest child 5 to 13).",
+            "covered": false
+          },
+          {
+            "fact": "Grandparent carers follow the same thresholds (single: $120,007; partnered: 2 part test), and can get FTB Part B until the end of the calendar year the youngest child turns 18.",
+            "covered": false
+          }
+        ],
+        "rationale": "The retrieved sources only provide high-level statements that FTB Part B uses adjusted taxable income and that some families meet a 2-part income test; they do not include the actual thresholds or mechanics needed for a full answer. The answer stays mostly within the sources, but it remains vague and omits the key details the question asks for.",
+        "usage": {
+          "prompt_tokens": 2967,
+          "completion_tokens": 395,
+          "total_tokens": 3362,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 3.6666666666666665
+    },
+    {
+      "id": "sa-027",
+      "category": "Family Tax Benefit",
+      "question": "What are the payment rates for Family Tax Benefit?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "documents/sites--default--files--2025-12--co029-2601.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-03--co029-2503.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/most-useful-information-for-growing-up.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-12--co029-2601.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-03--co029-2503.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-03--co029-2503.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/learning-about-child-support.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-03--co029-2503.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "The payment rates for Family Tax Benefit (FTB) vary depending on the specific part of the benefit and the family's circumstances. Here are the key details:\n\n### Family Tax Benefit Part A\n- **Base Rate**: The base rate is available for families with children aged 0 to 12 years. The maximum annual entitlement varies based on the number of children and their ages.\n- **Income Limits**: The payment decreases as family income increases. For example, families with an income above $123,497 will see a reduction of 30 cents for each dollar earned over this threshold.\n- **Annual Income Limits**: \n  - For families with 0 children: $122,190\n  - For families with 1 child: $122,190\n  - For families with 2 children: $128,383\n  - For families with 3 children: $140,014\n  - These limits vary based on the number of children and their ages [Source 6].\n\n### Family Tax Benefit Part B\n- **Maximum Rate**: \n  - For single-parent families, the higher earner must have an income of $123,234 or less to qualify.\n  - For couple families, the higher earner must have an income of $123,234 or less, while the lower earner can earn up to $6,789 without affecting the maximum rate.\n- **Reduction**: Each dollar of income above the thresholds reduces the payment by 20 cents [Source 8].\n\n### Additional Information\n- Families may also be eligible for a lump sum advance on their Family Tax Benefit Part A if they meet certain criteria, which allows them to access up to 7.5% of their annual entitlement in advance, subject to a limit [Source 4].\n\nFor precise payment amounts and further details based on individual circumstances, it is recommended to contact Services Australia or visit their website.",
+      "latencyMs": {
+        "retrieve": 485,
+        "generate": 4991,
+        "total": 5476
+      },
+      "usage": {
+        "prompt_tokens": 2101,
+        "completion_tokens": 385,
+        "total_tokens": 2486,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          4,
+          6,
+          8
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": false,
+        "recall": 0,
+        "firstRank": null,
+        "reciprocalRank": 0
+      },
+      "judge": {
+        "contextSufficiency": 2,
+        "faithfulness": 2,
+        "relevance": 4,
+        "completeness": 1,
+        "abstained": false,
+        "unsupportedClaims": [
+          "The answer does not provide the actual FTB Part A base rate amount.",
+          "The answer does not provide the actual FTB Part A maximum rate amounts.",
+          "The answer does not provide the actual FTB Part B maximum rate amounts.",
+          "'For single-parent families, the higher earner must have an income of $123,234 or less to qualify' is not supported by Source 8 and appears incorrect.",
+          "'Each dollar of income above the thresholds reduces the payment by 20 cents' is overgeneralised; Source 8 states this for the lower earner in couple families, not all thresholds.",
+          "'Base rate is available for families with children aged 0 to 12 years' is not supported by the sources."
+        ],
+        "factRecall": 0,
+        "facts": [
+          {
+            "fact": "The FTB Part A base rate is $72.94 for each child per fortnight.",
+            "covered": false
+          },
+          {
+            "fact": "The FTB Part A maximum rate per child per fortnight is $227.36 for a child 0 to 12, and $295.82 for a child 13 to 15 or 16 to 19 who meets the study requirements.",
+            "covered": false
+          },
+          {
+            "fact": "The FTB Part B maximum rate per family per fortnight is $193.34 when the youngest child is 0 to 4, and $134.96 when the youngest child is 5 to 18.",
+            "covered": false
+          },
+          {
+            "fact": "The yearly FTB Part A supplement is up to $938.05 per eligible child for 2025-26 (paid after balancing at the end of the financial year).",
+            "covered": false
+          },
+          {
+            "fact": "The yearly FTB Part B supplement is up to $459.90 per family for 2025-26.",
+            "covered": false
+          }
+        ],
+        "rationale": "The retrieved excerpts mostly show contents pages and partial income-test snippets, not the actual payment-rate tables, so the context is insufficient to fully answer the question. The answer focuses on eligibility and income limits instead of payment rates, and it includes unsupported or inaccurate claims about Part B thresholds.",
+        "usage": {
+          "prompt_tokens": 2848,
+          "completion_tokens": 445,
+          "total_tokens": 3293,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 2.3333333333333335
+    },
+    {
+      "id": "sa-028",
+      "category": "Family Tax Benefit",
+      "question": "How does my percentage of care affect my FTB payments?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "general/how-your-percentage-care-affects-your-family-tax-benefit-ftb-payments.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/what-can-affect-your-family-tax-benefit.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/what-can-affect-your-family-tax-benefit.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/what-can-affect-your-family-tax-benefit.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/family-tax-benefit-part-b-payment-rates.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/how-to-manage-your-child-support-assessment.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/how-your-percentage-care-affects-your-family-tax-benefit-ftb-payments.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/how-your-percentage-care-affects-your-family-tax-benefit-ftb-payments.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "Your percentage of care significantly impacts your Family Tax Benefit (FTB) payments. Here's how it works:\n\n1. **Care Percentage Assessment**: Your care percentage is determined based on how often you care for the child. If you and the other carer cannot agree on the care percentage, Services Australia will assess it for you, potentially requiring evidence of care provided [Source 1].\n\n2. **FTB Payment Eligibility**:\n   - If you care for a child **more than 65%** of the time, you are eligible for **100% of the FTB payment** for that child.\n   - If you care for a child **between 35% and 65%**, you can receive a partial FTB payment based on your actual care percentage.\n   - To qualify for any FTB payment, you must care for the child at least **35% of the time**. If your care is between **14% and 34%**, you will not receive FTB for that child, but you may still be eligible for other benefits like Rent Assistance or a Health Care Card. If your care is **less than 14%**, you will not receive FTB or other benefits [Source 7][Source 8].\n\n3. **Reporting Changes**: It is crucial to inform Services Australia if your care percentage changes, as this may affect your FTB payments. Failing to report changes could result in overpayments that you may need to repay [Source 8].\n\nIn summary, the more time you spend caring for a child, the higher your FTB payment will be, with specific thresholds determining eligibility and payment rates.",
+      "latencyMs": {
+        "retrieve": 259,
+        "generate": 4481,
+        "total": 4740
+      },
+      "usage": {
+        "prompt_tokens": 1987,
+        "completion_tokens": 332,
+        "total_tokens": 2319,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          1,
+          7,
+          8
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": true,
+        "recall": 1,
+        "firstRank": 1,
+        "reciprocalRank": 1
+      },
+      "judge": {
+        "contextSufficiency": 5,
+        "faithfulness": 4,
+        "relevance": 5,
+        "completeness": 5,
+        "abstained": false,
+        "unsupportedClaims": [
+          "It is crucial to inform Services Australia if your care percentage changes; the source specifically says to call the families line as soon as you can.",
+          "The summary claim that the more time you spend caring for a child, the higher your FTB payment will be is an unsupported generalisation beyond the stated thresholds."
+        ],
+        "factRecall": 0.8,
+        "facts": [
+          {
+            "fact": "You need to care for a child at least 35% of the time to get FTB for that child.",
+            "covered": true
+          },
+          {
+            "fact": "With more than 65% care you can get 100% of the FTB payment for the child.",
+            "covered": true
+          },
+          {
+            "fact": "With 35-65% care you can share FTB and get some FTB based on your actual care of the child.",
+            "covered": true
+          },
+          {
+            "fact": "With 14-34% care you won't get FTB for the child but may get other benefits such as Rent Assistance and a Health Care Card; with less than 14% care you get neither FTB nor those other benefits.",
+            "covered": true
+          },
+          {
+            "fact": "If your percentage of care changes you should tell the families line as soon as possible, as your FTB may change and overpayments may have to be paid back.",
+            "covered": false
+          }
+        ],
+        "rationale": "The answer is highly relevant and covers the key care-percentage thresholds and consequences. Its main weakness is minor wording drift from the source, especially replacing the specific instruction to call the families line with a broader claim about informing Services Australia, plus a slightly overgeneralised summary statement.",
+        "usage": {
+          "prompt_tokens": 2663,
+          "completion_tokens": 342,
+          "total_tokens": 3005,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 4.666666666666667
+    },
+    {
+      "id": "sa-029",
+      "category": "Family Tax Benefit",
+      "question": "What happens to FTB when my child turns 16?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "general/teenage-years.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/teenage-years.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/what-happens-when-your-child-turns-16.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/family-tax-benefit-when-your-child-16-to-19-and-stops-full-time-study-or-school.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/most-useful-information-for-growing-up.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/family-tax-benefit-when-your-child-16-to-19-and-stops-full-time-study-or-school.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/income-test-for-family-tax-benefit-part.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/family-tax-benefit-when-your-child-16-to-19-and-stops-full-time-study-or-school.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "When your child turns 16, your Family Tax Benefit (FTB) may change. You can continue to receive FTB for your child if they meet certain conditions:\n\n1. **Full-time Secondary Study**: Your child must be in full-time secondary study or have an acceptable adjusted study load.\n2. **Exemptions**: They may also be exempt from study requirements.\n3. **Income Support Payments**: Your child must not be receiving an income support payment in their own right or a payment from the Department of Veterans’ Affairs (DVA) [Source 6][Source 8].\n\nIf your child stops studying full-time or going to school after turning 16, you need to update their study end date to avoid overpayment of FTB [Source 4][Source 6]. \n\nAdditionally, at 16, your child can apply for a tax file number (TFN), access their immunisation history statement, open their own bank account, and get their own Medicare card [Source 3].",
+      "latencyMs": {
+        "retrieve": 497,
+        "generate": 3349,
+        "total": 3846
+      },
+      "usage": {
+        "prompt_tokens": 2232,
+        "completion_tokens": 206,
+        "total_tokens": 2438,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          3,
+          4,
+          6,
+          8
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": true,
+        "recall": 1,
+        "firstRank": 3,
+        "reciprocalRank": 0.3333333333333333
+      },
+      "judge": {
+        "contextSufficiency": 4,
+        "faithfulness": 5,
+        "relevance": 4,
+        "completeness": 3,
+        "abstained": false,
+        "unsupportedClaims": [],
+        "factRecall": 0.4,
+        "facts": [
+          {
+            "fact": "You can keep getting FTB after your child turns 16 only if they are in full-time secondary study (or equivalent), have an acceptable/adjusted study load, or are exempt from the study requirements.",
+            "covered": true
+          },
+          {
+            "fact": "FTB Part A may be paid until the end of the calendar year the child turns 19; FTB Part B until the end of the calendar year the child turns 18 (single parents, non-parent carers or grandparent carers only).",
+            "covered": false
+          },
+          {
+            "fact": "The child must not get an income support payment (or DVA education payment) in their own right; if the child claims a payment in their own right, your FTB for that child is cancelled.",
+            "covered": false
+          },
+          {
+            "fact": "If your child stops studying you must update their study end date, or you could be overpaid.",
+            "covered": true
+          },
+          {
+            "fact": "Your child's income from work does not affect your FTB payments.",
+            "covered": false
+          }
+        ],
+        "rationale": "The answer is well supported by the retrieved sources and mostly stays on topic, but it omits important FTB details such as duration/age limits, the cancellation effect if the child claims their own payment, and the point about the child's work income not affecting FTB. It also adds some extra age-16 information beyond FTB, which is relevant to the page but not central to the question.",
+        "usage": {
+          "prompt_tokens": 2796,
+          "completion_tokens": 322,
+          "total_tokens": 3118,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 4
+    },
+    {
+      "id": "sa-030",
+      "category": "Family Tax Benefit",
+      "question": "What are the immunisation requirements for Family Tax Benefit?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "documents/sites--default--files--2025-12--co029-2601.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-03--co029-2503.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/who-can-get-family-tax-benefit.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/what-are-immunisation-requirements.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/your-baby-grows.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/childrens-health-care.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/childrens-health-care.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/who-can-get-family-tax-benefit.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "To be eligible for Family Tax Benefit (FTB) Part A or Child Care Subsidy, your child must meet specific immunisation requirements. This means that your child needs to be vaccinated according to the National Immunisation Program schedule. The vaccinations must be recorded in the Australian Immunisation Register, which tracks vaccines given to individuals of all ages in Australia.\n\nIf you receive FTB Part A or Child Care Subsidy, it is essential to ensure that your child's immunisation status is up to date, as this information is used to verify eligibility for these payments [Source 4][Source 6][Source 7].",
+      "latencyMs": {
+        "retrieve": 361,
+        "generate": 2738,
+        "total": 3099
+      },
+      "usage": {
+        "prompt_tokens": 1875,
+        "completion_tokens": 123,
+        "total_tokens": 1998,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          4,
+          6,
+          7
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": true,
+        "recall": 1,
+        "firstRank": 1,
+        "reciprocalRank": 1
+      },
+      "judge": {
+        "contextSufficiency": 2,
+        "faithfulness": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "abstained": false,
+        "unsupportedClaims": [
+          "To be eligible for FTB Part A or Child Care Subsidy, your child must be vaccinated according to the National Immunisation Program schedule."
+        ],
+        "factRecall": 0.25,
+        "facts": [
+          {
+            "fact": "Immunisation requirements apply to FTB Part A (and Child Care Subsidy), not FTB Part B.",
+            "covered": true
+          },
+          {
+            "fact": "To meet the requirements a child must be up to date with their early childhood vaccinations, on a catch-up schedule according to the current Australian Immunisation Handbook, or have a valid exemption.",
+            "covered": false
+          },
+          {
+            "fact": "If a child does not meet the requirements, the family's FTB Part A rate is reduced for each such child — $35.28 per fortnight (guide for 1 Jan–19 Mar 2026), and the reduction also applies to lump sum claims.",
+            "covered": false
+          },
+          {
+            "fact": "Services Australia uses the Australian Immunisation Register to check whether the requirements are met, and will contact you before reducing payments.",
+            "covered": false
+          }
+        ],
+        "rationale": "The retrieved sources only clearly establish that immunisation requirements apply to FTB Part A and that Services Australia checks the Australian Immunisation Register; they do not provide the detailed criteria or payment reduction consequences needed for a full answer. The answer is relevant but incomplete, and it adds a specific claim about following the National Immunisation Program schedule that is not stated in the sources.",
+        "usage": {
+          "prompt_tokens": 2324,
+          "completion_tokens": 307,
+          "total_tokens": 2631,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 3
+    },
+    {
+      "id": "sa-042",
+      "category": "Carer Payments",
+      "question": "Who can get Carer Payment?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "general/what-help-there-when-adult-dies.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/choosing-between-carer-payment-and-age-pension.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/top-payments-for-caring-for-someone.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/choosing-between-carer-payment-and-age-pension.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/choosing-between-carer-payment-and-age-pension.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/getting-payment-if-youre-carer.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/carer-payment.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-12--co029-2601.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "To be eligible for Carer Payment, both you and the person you provide care for must meet specific criteria. Here are the key eligibility requirements:\n\n1. **Care Requirement**: You must be providing constant care for a person who has a disability, a severe medical condition, or is frail aged. Constant care generally means providing care for a significant amount of time each day, roughly equivalent to a normal working day.\n\n2. **Eligibility of the Care Receiver**: The person you care for must also meet certain eligibility criteria related to their condition.\n\nFor more detailed information on the specific eligibility requirements for both the carer and the person receiving care, you can refer to the official guidelines on the Services Australia website [here](https://www.servicesaustralia.gov.au/who-can-get-carer-payment) [Source 7].",
+      "latencyMs": {
+        "retrieve": 468,
+        "generate": 2802,
+        "total": 3270
+      },
+      "usage": {
+        "prompt_tokens": 2155,
+        "completion_tokens": 167,
+        "total_tokens": 2322,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          7
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": false,
+        "recall": 0,
+        "firstRank": null,
+        "reciprocalRank": 0
+      },
+      "judge": {
+        "contextSufficiency": 3,
+        "faithfulness": 5,
+        "relevance": 5,
+        "completeness": 2,
+        "abstained": false,
+        "unsupportedClaims": [],
+        "factRecall": 0.2,
+        "facts": [
+          {
+            "fact": "Both the carer and the person being cared for need to meet eligibility rules for Carer Payment.",
+            "covered": true
+          },
+          {
+            "fact": "Both the carer and the person cared for must be Australian residents and meet an income and assets test.",
+            "covered": false
+          },
+          {
+            "fact": "The carer must provide constant care to someone who needs care for at least 6 months, or be caring for someone at the end of their life.",
+            "covered": false
+          },
+          {
+            "fact": "Constant care means care for a large amount of time daily, roughly equal to a normal working day, which stops you working full time.",
+            "covered": false
+          },
+          {
+            "fact": "You may still get Carer Payment if you do paid work or are self-employed for up to 100 hours in a 4 week period.",
+            "covered": false
+          }
+        ],
+        "rationale": "The answer is faithful and directly answers the question, but it is quite incomplete: it omits important eligibility details such as residency/income-assets rules, duration or end-of-life care conditions, and the work-hours rule. The retrieved sources only partially contain those fuller criteria, so the context itself is somewhat insufficient for a complete answer.",
+        "usage": {
+          "prompt_tokens": 2643,
+          "completion_tokens": 270,
+          "total_tokens": 2913,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 4
+    },
+    {
+      "id": "sa-043",
+      "category": "Carer Payments",
+      "question": "How much Carer Payment can I get?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "general/most-useful-information-for-caring-for-someone.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/top-payments-for-caring-for-someone.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/most-useful-information-for-caring-for-someone.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/most-useful-information-for-caring-for-someone.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/top-payments-for-caring-for-someone.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/how-much-child-disability-assistance-payment-you-can-get.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "allowances/how-much-carer-allowance-you-can-get.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "allowances/carer-allowance-rules-for-person-you-care-for.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "The amount of Carer Payment you can receive varies based on your circumstances, specifically whether you are single or partnered. \n\n1. **Single Rate**: If you are single, you can receive a higher rate of Carer Payment.\n2. **Partnered Rate**: If you are partnered, the payment amount will be lower than the single rate.\n\nFor the exact payment rates, you would need to refer to the latest information from Services Australia, as these rates can change. You can find more details on how much Carer Payment you can get on the Services Australia website [here](https://www.servicesaustralia.gov.au/how-much-carer-payment-you-can-get) [Source 5]. \n\nIf you need specific figures or further details about your eligibility, please let me know!",
+      "latencyMs": {
+        "retrieve": 313,
+        "generate": 2912,
+        "total": 3225
+      },
+      "usage": {
+        "prompt_tokens": 2242,
+        "completion_tokens": 160,
+        "total_tokens": 2402,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          5
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": false,
+        "recall": 0,
+        "firstRank": null,
+        "reciprocalRank": 0
+      },
+      "judge": {
+        "contextSufficiency": 2,
+        "faithfulness": 5,
+        "relevance": 5,
+        "completeness": 2,
+        "abstained": false,
+        "unsupportedClaims": [],
+        "factRecall": 0.2,
+        "facts": [
+          {
+            "fact": "Carer Payment has different rates for single and partnered people.",
+            "covered": true
+          },
+          {
+            "fact": "The maximum total rate for a single person is $1,178.70 per fortnight (basic rate $1,079.70 + Pension Supplement $84.90 + Energy Supplement $14.10).",
+            "covered": false
+          },
+          {
+            "fact": "The maximum total rate for a couple is $888.50 each per fortnight ($1,777.00 combined).",
+            "covered": false
+          },
+          {
+            "fact": "Rates are adjusted every 20 March and 20 September, and the amount depends on the income and assets test.",
+            "covered": false
+          },
+          {
+            "fact": "Carer Supplement is paid automatically each year if you get Carer Payment for a period that includes 1 July.",
+            "covered": false
+          }
+        ],
+        "rationale": "The retrieved sources only clearly state that Carer Payment has different rates for single and partnered people; they do not include the actual rates or adjustment details needed for a full answer. The answer stays within what the sources support, but it omits the key payment amounts and related details a complete response should provide.",
+        "usage": {
+          "prompt_tokens": 2717,
+          "completion_tokens": 261,
+          "total_tokens": 2978,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 4
+    },
+    {
+      "id": "sa-044",
+      "category": "Carer Payments",
+      "question": "Who can get Carer Allowance?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "general/choosing-between-carer-payment-and-age-pension.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/top-payments-for-caring-for-someone.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/how-to-manage-carer-allowance.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/choosing-between-carer-payment-and-age-pension.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/choosing-between-carer-payment-and-age-pension.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "allowances/carer-allowance-rules-for-person-you-care-for.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/how-much-child-disability-assistance-payment-you-can-get.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "allowances/how-much-carer-allowance-you-can-get.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "To be eligible for Carer Allowance, both you and the person you care for must meet specific criteria:\n\n1. **Care Receiver's Requirements**:\n   - The person you care for must need care for at least 12 months or have a terminal medical condition.\n   - They must be assessed as needing care by a medical professional.\n   - They can be cared for in their home or your home.\n   - They must meet the residence rules set by Services Australia.\n\n2. **Carer's Requirements**:\n   - You must be providing care to the eligible person.\n\nYou can receive Carer Allowance for more than one person, specifically up to two adults and multiple children, provided each meets the eligibility criteria [Source 2][Source 6].",
+      "latencyMs": {
+        "retrieve": 324,
+        "generate": 2794,
+        "total": 3118
+      },
+      "usage": {
+        "prompt_tokens": 2189,
+        "completion_tokens": 152,
+        "total_tokens": 2341,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          2,
+          6
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": false,
+        "recall": 0,
+        "firstRank": null,
+        "reciprocalRank": 0
+      },
+      "judge": {
+        "contextSufficiency": 2,
+        "faithfulness": 5,
+        "relevance": 5,
+        "completeness": 2,
+        "abstained": false,
+        "unsupportedClaims": [],
+        "factRecall": 0.2,
+        "facts": [
+          {
+            "fact": "Both the carer and the person being cared for need to meet rules for Carer Allowance.",
+            "covered": true
+          },
+          {
+            "fact": "The carer must meet residence rules and provide daily care and attention to someone who needs it, in their home or the carer's home.",
+            "covered": false
+          },
+          {
+            "fact": "There is no assets test, but there is an income test: the carer and partner's combined adjusted taxable income must be less than $250,000 per financial year.",
+            "covered": false
+          },
+          {
+            "fact": "There is no income test for the person being cared for.",
+            "covered": false
+          },
+          {
+            "fact": "The person cared for must have a disability, medical condition or be frail aged and need ongoing daily care for at least 12 months, or have a terminal medical condition.",
+            "covered": false
+          }
+        ],
+        "rationale": "The retrieved sources only partially cover eligibility: they clearly state some rules for the person cared for and mention that both parties must meet rules, but they do not provide the full carer-side eligibility details needed for a complete answer. The answer stays within the sources and is relevant, but it omits important eligibility elements such as residence and income-test details for the carer and key condition details about the person being cared for.",
+        "usage": {
+          "prompt_tokens": 2664,
+          "completion_tokens": 290,
+          "total_tokens": 2954,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 4
+    },
+    {
+      "id": "sa-045",
+      "category": "Carer Payments",
+      "question": "Can I get both Carer Payment and Carer Allowance at the same time?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "general/what-help-there-when-adult-dies.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "pensions/when-and-how-to-tell-us-about-overseas-travel-if-you-get-age-pension.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/residence-rules-for-natural-disaster-support.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/payment-accuracy-reviews.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/what-help-there-when-child-dies.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/how-much-child-disability-assistance-payment-you-can-get.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "allowances/how-much-carer-allowance-you-can-get.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "allowances/carer-allowance-rules-for-person-you-care-for.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "No, you cannot receive both Carer Payment and Carer Allowance at the same time. If you are receiving Carer Payment, you are not eligible for Carer Allowance. Conversely, if you are receiving Carer Allowance, you must not be receiving Carer Payment. Each payment has specific eligibility criteria, and you can only qualify for one at a time based on your circumstances [Source 1].",
+      "latencyMs": {
+        "retrieve": 589,
+        "generate": 1766,
+        "total": 2355
+      },
+      "usage": {
+        "prompt_tokens": 2099,
+        "completion_tokens": 83,
+        "total_tokens": 2182,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          1
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": false,
+        "recall": 0,
+        "firstRank": null,
+        "reciprocalRank": 0
+      },
+      "judge": {
+        "contextSufficiency": 1,
+        "faithfulness": 2,
+        "relevance": 5,
+        "completeness": 1,
+        "abstained": false,
+        "unsupportedClaims": [
+          "No, you cannot receive both Carer Payment and Carer Allowance at the same time.",
+          "If you are receiving Carer Payment, you are not eligible for Carer Allowance.",
+          "Conversely, if you are receiving Carer Allowance, you must not be receiving Carer Payment.",
+          "you can only qualify for one at a time based on your circumstances"
+        ],
+        "factRecall": 0,
+        "facts": [
+          {
+            "fact": "Yes, you may be able to get both Carer Payment and Carer Allowance, depending on your circumstances.",
+            "covered": false
+          },
+          {
+            "fact": "You can submit a combined claim for both payments.",
+            "covered": false
+          },
+          {
+            "fact": "Carer Allowance is a supplementary payment, while Carer Payment is for people giving constant care.",
+            "covered": false
+          }
+        ],
+        "rationale": "The retrieved sources do not contain enough information to answer the question fully, and Source 1 only states a specific bereavement-condition exclusion rather than a general rule. The answer overgeneralizes this into a blanket prohibition, contradicting the reference facts and lacking support from the provided sources.",
+        "usage": {
+          "prompt_tokens": 2424,
+          "completion_tokens": 246,
+          "total_tokens": 2670,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 2.6666666666666665
+    },
+    {
+      "id": "sa-046",
+      "category": "Carer Payments",
+      "question": "What is Carer Adjustment Payment?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "general/most-useful-information-for-caring-for-someone.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/most-useful-information-for-caring-for-someone.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/how-to-claim-carer-adjustment-payment.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-12--co029-2601.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-03--co029-2503.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-12--co029-2601.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-03--co029-2503.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/caring-for-child-with-disability.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "The Carer Adjustment Payment is a one-off, ex-gratia lump sum payment of up to $10,000 designed to assist families where a child aged under 7 has been diagnosed with a severe disability or severe medical condition. This payment is intended to help families manage the significant adjustments in care arrangements that result from such diagnoses. \n\nTo be eligible for the Carer Adjustment Payment, you must apply within two years of the date your child's condition was first diagnosed and demonstrate a strong need for financial assistance when claiming the payment [Source 6][Source 8].",
+      "latencyMs": {
+        "retrieve": 724,
+        "generate": 3679,
+        "total": 4403
+      },
+      "usage": {
+        "prompt_tokens": 2132,
+        "completion_tokens": 113,
+        "total_tokens": 2245,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          6,
+          8
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": false,
+        "recall": 0,
+        "firstRank": null,
+        "reciprocalRank": 0
+      },
+      "judge": {
+        "contextSufficiency": 3,
+        "faithfulness": 5,
+        "relevance": 5,
+        "completeness": 3,
+        "abstained": false,
+        "unsupportedClaims": [],
+        "factRecall": 0.2,
+        "facts": [
+          {
+            "fact": "Carer Adjustment Payment is a one-off payment to support families in financial hardship after a catastrophic event affecting a child younger than 7.",
+            "covered": false
+          },
+          {
+            "fact": "It is up to $10,000 for each child affected by a catastrophic event, depending on family circumstances, and is not taxable.",
+            "covered": false
+          },
+          {
+            "fact": "Catastrophic events include childhood stroke, diagnosis of a severe medical condition such as childhood cancer, or a car accident or other serious accident.",
+            "covered": false
+          },
+          {
+            "fact": "To be eligible you must be getting Carer Allowance for the child, have a very strong need for financial help, and provide full time care for at least 2 months after the event; you and your partner must not be eligible for an income support payment.",
+            "covered": false
+          },
+          {
+            "fact": "You must claim within 2 years of a doctor first diagnosing the child's condition.",
+            "covered": true
+          }
+        ],
+        "rationale": "The answer is faithful and directly answers the question, but it gives only a partial description. It omits key aspects available in the references such as the catastrophic event framing, fuller eligibility conditions, and other important details like per-child/payment circumstances.",
+        "usage": {
+          "prompt_tokens": 2589,
+          "completion_tokens": 275,
+          "total_tokens": 2864,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 4.333333333333333
+    },
+    {
+      "id": "sa-123",
+      "category": "Migrants & Refugees",
+      "question": "What is the newly arrived resident's waiting period?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "documents/sites--default--files--2025-03--co029-2503.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-12--co029-2601.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-03--co029-2503.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-12--co029-2601.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-03--co029-2503.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/residence-rules-for-carer-allowance.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/when-youll-get-your-first-jobseeker-payment.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/when-youll-get-your-first-youth-allowance-for-students-and-apprentices-payment.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "The newly arrived resident's waiting period applies to migrants who become holders of a permanent visa or specified temporary visa. This waiting period generally starts from the date the person first begins residing in Australia on the visa and ends when they have been physically present in Australia for the required period.\n\nThere are exemptions from this waiting period for certain payments or concession cards for individuals in specific circumstances. For more detailed information, you can visit the Services Australia website [Source 1][Source 2].",
+      "latencyMs": {
+        "retrieve": 474,
+        "generate": 2112,
+        "total": 2586
+      },
+      "usage": {
+        "prompt_tokens": 1738,
+        "completion_tokens": 95,
+        "total_tokens": 1833,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          1,
+          2
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": true,
+        "recall": 0.6666666666666666,
+        "firstRank": 2,
+        "reciprocalRank": 0.5
+      },
+      "judge": {
+        "contextSufficiency": 2,
+        "faithfulness": 5,
+        "relevance": 4,
+        "completeness": 2,
+        "abstained": false,
+        "unsupportedClaims": [],
+        "factRecall": 0.6,
+        "facts": [
+          {
+            "fact": "The newly arrived resident's waiting period applies to migrants when they become the holder of a permanent visa or specified temporary visa.",
+            "covered": true
+          },
+          {
+            "fact": "It generally starts from the date the person first starts residing in Australia on the visa and ends when they have been physically present in Australia for the required period.",
+            "covered": true
+          },
+          {
+            "fact": "The length depends on the payment: 208 weeks (up to 4 years) for payments such as JobSeeker Payment.",
+            "covered": false
+          },
+          {
+            "fact": "Some payments have shorter waiting periods, e.g. 52 weeks (one year) for Family Tax Benefit Part A and Carer Allowance, and 104 weeks (2 years) for Parental Leave Pay and Carer Payment.",
+            "covered": false
+          },
+          {
+            "fact": "Exemptions from the waiting period exist for certain payments or concession cards for people in particular circumstances.",
+            "covered": true
+          }
+        ],
+        "rationale": "The retrieved sources support the basic definition, start/end rule, and existence of exemptions, but they do not provide the specific waiting-period lengths by payment needed for a full answer. The answer is faithful and on-topic, but incomplete because it omits the actual duration details implied by the question.",
+        "usage": {
+          "prompt_tokens": 2174,
+          "completion_tokens": 282,
+          "total_tokens": 2456,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 3.6666666666666665
+    },
+    {
+      "id": "sa-124",
+      "category": "Migrants & Refugees",
+      "question": "What payments can refugees get?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "employment/mutual-obligation-requirements-for-newly-arrived-refugees.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/what-refugee-servicing-network-can-help-you-with.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "migrants/refugees-and-asylum-seekers.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/what-your-parenting-payment-commitments-are.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/urdu.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/how-much-crisis-payment-for-humanitarian-entrants-you-can-get.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/who-can-get-crisis-payment-for-humanitarian-entrants.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/who-can-get-crisis-payment-for-humanitarian-entrants.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "Refugees in Australia can access several payments and services through Services Australia. The main payments available include:\n\n1. **Crisis Payment for Humanitarian Entrants**: This is a one-off payment equal to a week’s pay at the maximum basic rate of your income support payment. To be eligible, you must:\n   - Have entered Australia on a specific humanitarian visa (subclasses 200, 201, 202, 203, or 204).\n   - Be eligible for or receiving an income support payment or ABSTUDY Living Allowance.\n   - Be in severe financial hardship.\n   - Contact Services Australia or make a claim within 7 days of your first arrival in Australia and submit your claim within 14 days [Source 6][Source 8].\n\n2. **Parenting Payment**: This payment is available for those who are raising children and may have mutual obligation requirements to fulfill [Source 1][Source 4].\n\n3. **JobSeeker Payment**: This is available for refugees who are looking for work and also has mutual obligation requirements [Source 1].\n\n4. **Youth Allowance for Job Seekers**: This payment is aimed at younger refugees who are seeking employment [Source 1].\n\nAdditionally, refugees can receive assistance in various forms, such as help with obtaining a Medicare card, language support, and access to seminars about payments and services [Source 2][Source 3].\n\nIf you need more specific information about eligibility or how to apply for these payments, please let me know!",
+      "latencyMs": {
+        "retrieve": 354,
+        "generate": 4766,
+        "total": 5120
+      },
+      "usage": {
+        "prompt_tokens": 2022,
+        "completion_tokens": 310,
+        "total_tokens": 2332,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          8
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": true,
+        "recall": 1,
+        "firstRank": 1,
+        "reciprocalRank": 1
+      },
+      "judge": {
+        "contextSufficiency": 3,
+        "faithfulness": 3,
+        "relevance": 4,
+        "completeness": 3,
+        "abstained": false,
+        "unsupportedClaims": [
+          "Refugees can access several payments and services through Services Australia (broad claim not specifically established by the retrieved sources beyond some listed payments/services).",
+          "Youth Allowance for Job Seekers is aimed at younger refugees who are seeking employment.",
+          "Refugees can receive assistance with obtaining a Medicare card, language support, and seminars as part of answering what payments refugees can get.",
+          "Submit your Crisis Payment claim within 14 days after contact (supported by Source 7, but the answer cites Source 6 and Source 8 only)."
+        ],
+        "factRecall": 0.6,
+        "facts": [
+          {
+            "fact": "Crisis Payment for humanitarian entrants is a one-off payment for people who have arrived in Australia as a humanitarian entrant for the first time.",
+            "covered": true
+          },
+          {
+            "fact": "Crisis Payment for humanitarian entrants equals a week's pay at the maximum basic rate of the person's income support payment, and only one can be received.",
+            "covered": true
+          },
+          {
+            "fact": "To get Crisis Payment you must hold a humanitarian visa (subclass 200, 201, 202, 203 or 204), be eligible for or getting an income support payment, be in severe financial hardship, and contact Services Australia or claim within 7 days of first arrival.",
+            "covered": true
+          },
+          {
+            "fact": "Newly arrived refugees may get income support payments such as JobSeeker Payment, Youth Allowance for job seekers or Parenting Payment (with mutual obligation requirements), claimed using the Claim for persons granted a Refugee, Humanitarian or Protection visa form.",
+            "covered": false
+          },
+          {
+            "fact": "Asylum seekers unable to support themselves while resolving their immigration status may be able to get the Status Resolution Support Services (SRSS) payment.",
+            "covered": false
+          }
+        ],
+        "rationale": "The answer correctly covers Crisis Payment and mentions some refugee-related income support payments, but it adds service information that does not answer the payment question and includes minor unsupported characterization such as Youth Allowance being for 'younger refugees.' It also misses asylum seeker support and the claim-form detail from the reference facts.",
+        "usage": {
+          "prompt_tokens": 2713,
+          "completion_tokens": 433,
+          "total_tokens": 3146,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 3.3333333333333335
+    },
+    {
+      "id": "sa-125",
+      "category": "Migrants & Refugees",
+      "question": "What is the Refugee Servicing Network?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "general/what-refugee-servicing-network-can-help-you-with.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "migrants/refugee-servicing-network.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "migrants/refugees.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/multicultural-servicing-strategy-2023-to-2025.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "migrants/refugees-and-asylum-seekers.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/information-your-language.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/dari.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/pashto.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "The Refugee Servicing Network is a program designed to assist newly arrived refugees, humanitarian entrants, and individuals holding a Permanent Protection visa in Australia. It provides support to help these individuals settle into their new environment by offering information and assistance regarding government payments and services.\n\nKey services offered by the Refugee Servicing Network include:\n\n- Helping individuals find out about available payments.\n- Assisting with obtaining a Medicare card.\n- Providing access to multilingual support, allowing individuals to communicate in their preferred language.\n- Organizing free seminars about payments and services.\n- Assisting with applications for payments and exemptions.\n- Helping individuals find work.\n\nTo access these services, individuals are encouraged to inform the network of their arrival on the day they arrive in Australia, ensuring they receive help as soon as possible [Source 2][Source 3].",
+      "latencyMs": {
+        "retrieve": 214,
+        "generate": 2564,
+        "total": 2778
+      },
+      "usage": {
+        "prompt_tokens": 1813,
+        "completion_tokens": 164,
+        "total_tokens": 1977,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          2,
+          3
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": true,
+        "recall": 0.6666666666666666,
+        "firstRank": 1,
+        "reciprocalRank": 1
+      },
+      "judge": {
+        "contextSufficiency": 4,
+        "faithfulness": 4,
+        "relevance": 5,
+        "completeness": 4,
+        "abstained": false,
+        "unsupportedClaims": [
+          "The Refugee Servicing Network is a program designed to assist newly arrived refugees, humanitarian entrants, and individuals holding a Permanent Protection visa in Australia.",
+          "It provides support to help these individuals settle into their new environment by offering information and assistance regarding government payments and services.",
+          "Individuals are encouraged to inform the network of their arrival on the day they arrive in Australia."
+        ],
+        "factRecall": 0.6,
+        "facts": [
+          {
+            "fact": "The Refugee Servicing Network provides help for newly arrived refugees, humanitarian entrants, or people with a Permanent Protection visa to live in Australia.",
+            "covered": true
+          },
+          {
+            "fact": "It can help you find out about payments and apply for payments and exemptions.",
+            "covered": true
+          },
+          {
+            "fact": "It can also help you get a Medicare card, talk to someone in your language, attend free seminars about payments and services, and find work.",
+            "covered": true
+          },
+          {
+            "fact": "You should tell Services Australia on the day you arrive, using the notification of refugee arrival form, which a coordinator or case worker can complete.",
+            "covered": false
+          },
+          {
+            "fact": "Once notified, Services Australia books a new claim interview and can arrange an interpreter.",
+            "covered": false
+          }
+        ],
+        "rationale": "The answer is relevant and mostly supported by the retrieved pages about who the network helps and what services it offers. However, it adds lightly rephrased claims not stated in the sources (for example calling it a 'program' and saying to inform 'the network'), and it omits the more specific arrival-process details from the reference facts.",
+        "usage": {
+          "prompt_tokens": 2286,
+          "completion_tokens": 330,
+          "total_tokens": 2616,
+          "prompt_tokens_details": {
+            "cached_tokens": 1792,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 4.333333333333333
+    },
+    {
+      "id": "sa-126",
+      "category": "Migrants & Refugees",
+      "question": "What help is available for people migrating to Australia?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "general/migrating-to-australia.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/migrating-to-australia.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/visiting-australia.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/moving-to-australia.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/migrating-to-australia.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/new-to-jobseeker-payment.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/migrating-to-australia.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/most-useful-information-for-moving-to-australia.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "People migrating to Australia may receive various forms of assistance from Services Australia, depending on their specific circumstances. Here are some key types of support available:\n\n1. **Pacific Australia Labour Mobility (PALM) Workers**: Eligible PALM workers and their families can access support for family and health services while in Australia.\n\n2. **Temporary Protection Visa (TPV) and Safe Haven Enterprise Visa (SHEV)**: Individuals transitioning from TPV or SHEV to a permanent visa may receive assistance.\n\n3. **Afghan Temporary Humanitarian Visa Holders**: Those who evacuated from Afghanistan on or after August 19, 2021, can access specific payments and support services.\n\n4. **Ukrainian Nationals**: Support is available for Ukrainian nationals who have recently arrived in Australia.\n\n5. **Individuals from Israel and the State of Palestine**: There are specific supports for these groups as well.\n\n6. **Assurance of Support**: This program provides financial support to newly arrived migrants, ensuring they have sufficient means to support themselves.\n\n7. **Health Care**: Migrants with a valid visa may be eligible for Medicare services, which offer lower-cost health care.\n\n8. **Employment Services**: Programs like the Remote Australia Employment Service (RAES) help migrants build skills and find jobs, particularly in remote areas.\n\n9. **Language and Citizenship Support**: Services are available to help migrants learn English and navigate the process of becoming an Australian citizen.\n\nFor more detailed information on specific eligibility criteria, payment rates, and application processes, individuals should refer to the relevant sections on the Services Australia website or contact them directly [Source 1][Source 4][Source 7].",
+      "latencyMs": {
+        "retrieve": 270,
+        "generate": 4970,
+        "total": 5240
+      },
+      "usage": {
+        "prompt_tokens": 2270,
+        "completion_tokens": 340,
+        "total_tokens": 2610,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          1,
+          4,
+          7
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": true,
+        "recall": 1,
+        "firstRank": 1,
+        "reciprocalRank": 1
+      },
+      "judge": {
+        "contextSufficiency": 4,
+        "faithfulness": 3,
+        "relevance": 5,
+        "completeness": 3,
+        "abstained": false,
+        "unsupportedClaims": [
+          "Assurance of Support 'provides financial support to newly arrived migrants, ensuring they have sufficient means to support themselves.'",
+          "Support is available for Ukrainian nationals who have recently arrived in Australia.",
+          "There are specific supports for people from Israel and the State of Palestine in Australia.",
+          "Services are available to help migrants learn English (the retrieved excerpts do not state the free classes/program details in the answer)."
+        ],
+        "factRecall": 0.2,
+        "facts": [
+          {
+            "fact": "Newly arrived residents may be able to get cheaper health care, talk to Services Australia in their language, attend free talks about payments and services, get help to find work, and apply for payments and services.",
+            "covered": false
+          },
+          {
+            "fact": "You may be able to get an income support payment depending on your situation, but most payments have waiting periods and residence rules.",
+            "covered": false
+          },
+          {
+            "fact": "Interpreters are arranged for free, and documents requested for a claim are translated at no cost.",
+            "covered": false
+          },
+          {
+            "fact": "If you have a valid visa you may be able to use Medicare services for lower cost health care.",
+            "covered": true
+          },
+          {
+            "fact": "Free English classes are available through the Adult Migrant English Program, and Services Australia can refer you to the Skills for Education and Employment program.",
+            "covered": false
+          }
+        ],
+        "rationale": "The answer is on-topic and captures several support categories listed in the sources, but it misses important practical help mentioned in the reference facts, such as language assistance, payments, and application help. It also adds unsupported detail about Assurance of Support and states support for some groups based only on headings rather than substantive source content.",
+        "usage": {
+          "prompt_tokens": 2937,
+          "completion_tokens": 352,
+          "total_tokens": 3289,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 3.6666666666666665
+    },
+    {
+      "id": "sa-127",
+      "category": "Migrants & Refugees",
+      "question": "Can New Zealand citizens get payments in Australia?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "general/most-useful-information-for-moving-to-australia.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/new-zealand-citizens-claiming-payments-australia.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/top-payments-for-moving-to-australia.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "centrelink/centrelink-online-account-help-claim-disaster-recovery-payment.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/most-useful-information-for-moving-to-australia.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-03--co029-2503.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-12--co029-2601.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "pensions/when-you-leave-australia-if-you-get-age-pension.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "Yes, New Zealand citizens living in Australia may be eligible to receive certain Centrelink payments or concession cards. The specific payments available include:\n\n- Child Care Subsidy\n- Double Orphan Pension\n- Family Tax Benefit\n- Foster Child Health Care Card\n- Newborn Upfront Payment and Newborn Supplement\n- Parental Leave Pay\n- Parenting Payment\n\nEligibility for these payments can depend on various factors, including residency status and specific circumstances related to the payment type [Source 2][Source 3].",
+      "latencyMs": {
+        "retrieve": 494,
+        "generate": 1906,
+        "total": 2400
+      },
+      "usage": {
+        "prompt_tokens": 2000,
+        "completion_tokens": 102,
+        "total_tokens": 2102,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          2,
+          3
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": true,
+        "recall": 1,
+        "firstRank": 2,
+        "reciprocalRank": 0.5
+      },
+      "judge": {
+        "contextSufficiency": 2,
+        "faithfulness": 5,
+        "relevance": 5,
+        "completeness": 2,
+        "abstained": false,
+        "unsupportedClaims": [],
+        "factRecall": 0.25,
+        "facts": [
+          {
+            "fact": "Yes - New Zealand citizens living in Australia may be eligible to get Centrelink payments or concession cards, depending on the payment.",
+            "covered": true
+          },
+          {
+            "fact": "A New Zealand citizen who enters Australia on a New Zealand passport is issued a Special Category Visa (SCV, subclass 444); SCV holders are either protected or non-protected, based on their residence around 26 February 2001.",
+            "covered": false
+          },
+          {
+            "fact": "Non-protected SCV holders who have lived in Australia for 10 continuous years on that visa may get JobSeeker Payment or Youth Allowance for a one-off period of up to 6 months.",
+            "covered": false
+          },
+          {
+            "fact": "The New Zealand Disaster Recovery Payment (one-off) and New Zealand Disaster Recovery Allowance (short-term income support) help New Zealand citizens living in Australia affected by a declared disaster; claimants must be non-protected SCV holders.",
+            "covered": false
+          }
+        ],
+        "rationale": "The answer is faithful and directly answers the question, but it only gives a partial list of possible payments and omits important eligibility distinctions and disaster-related support noted in the reference facts. The retrieved sources themselves are limited and do not contain enough detail to fully answer the broader eligibility question.",
+        "usage": {
+          "prompt_tokens": 2455,
+          "completion_tokens": 288,
+          "total_tokens": 2743,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 4
+    },
+    {
+      "id": "sa-128",
+      "category": "Migrants & Refugees",
+      "question": "What is the Status Resolution Support Services payment?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "general/most-useful-information-for-moving-to-australia.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/persian-farsi.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/persian-farsi.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/persian-farsi.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/somali.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/forms-code-for-individuals.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/how-to-manage-your-status-resolution-support-services-payment.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/someone-to-deal-with-us-about-your-status-resolution-support-services-payment.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "The Status Resolution Support Services (SRSS) payment is a financial support program provided by Services Australia for individuals who are in Australia and are seeking to resolve their immigration status. This payment is designed to assist those who are not eligible for other forms of government assistance while they are awaiting the outcome of their immigration matters.\n\nTo apply for the SRSS payment, individuals must contact a SRSS service provider in their state or territory, who will assist them with the application process [Source 1].\n\nIf you are receiving the SRSS payment, you have certain obligations, including reporting any changes in your circumstances and any income you or your partner earn from work [Source 7].",
+      "latencyMs": {
+        "retrieve": 309,
+        "generate": 2448,
+        "total": 2757
+      },
+      "usage": {
+        "prompt_tokens": 1908,
+        "completion_tokens": 133,
+        "total_tokens": 2041,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          1,
+          7
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": false,
+        "recall": 0,
+        "firstRank": null,
+        "reciprocalRank": 0
+      },
+      "judge": {
+        "contextSufficiency": 2,
+        "faithfulness": 2,
+        "relevance": 5,
+        "completeness": 2,
+        "abstained": false,
+        "unsupportedClaims": [
+          "The SRSS payment is a financial support program provided by Services Australia for individuals who are in Australia and are seeking to resolve their immigration status.",
+          "It is designed to assist those who are not eligible for other forms of government assistance while they are awaiting the outcome of their immigration matters."
+        ],
+        "factRecall": 0,
+        "facts": [
+          {
+            "fact": "The SRSS payment is a regular payment to help with basic living costs while you are waiting to hear about your immigration status.",
+            "covered": false
+          },
+          {
+            "fact": "You may be able to get it if you are unable to support yourself while resolving your immigration status; the Department of Home Affairs decides eligibility and tells Services Australia.",
+            "covered": false
+          },
+          {
+            "fact": "It includes the SRSS Living Allowance, and Home Affairs may also approve a rent allowance and an allowance for dependent children.",
+            "covered": false
+          },
+          {
+            "fact": "While getting SRSS you can't get other payments or services from Services Australia.",
+            "covered": false
+          },
+          {
+            "fact": "To apply, contact an SRSS service provider in your state or territory, who helps you apply and arrange a claim appointment.",
+            "covered": false
+          }
+        ],
+        "rationale": "The retrieved sources mostly contain navigation and management/application snippets, not the core description of what SRSS is, eligibility, components, or exclusions, so the context is insufficient for a full answer. The answer adds descriptive claims about purpose and eligibility that are not stated in the provided sources and omits most key facts.",
+        "usage": {
+          "prompt_tokens": 2356,
+          "completion_tokens": 315,
+          "total_tokens": 2671,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 3
+    },
+    {
+      "id": "sa-129",
+      "category": "Going Overseas",
+      "question": "What happens to my Centrelink payment if I go overseas?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "general/when-and-how-to-tell-us-about-overseas-travel-if-you-get-disability-support-pension.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/repaying-money-you-owe-if-you-no-longer-get-payment-from-us.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/travel-outside-australia-rules-for-farm-household-allowance.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/travel-outside-australia-rules-for-carer-allowance.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/how-to-repay-money-you-owe-to-centrelink.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/change-circumstances-if-you-get-youth-disability-supplement.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/travel-outside-australia-rules-for-carer-payment.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/changing-your-circumstances-when-you-get-student-start-up-loan.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "If you go overseas, your Centrelink payment may be affected depending on the duration and purpose of your travel:\n\n1. **Short-term Travel**: If you leave Australia temporarily (for less than 28 days in a 12-month period), your payment may continue, but you must inform Centrelink about your travel plans and provide any required supporting documents before you leave. If you do not provide the necessary evidence, your payment may stop when you depart [Source 1].\n\n2. **Long-term Travel**: If you leave Australia to live in another country, your payment will stop when you depart [Source 3][Source 4].\n\n3. **Approved Reasons for Travel**: If you are traveling for an approved reason (such as family crisis, humanitarian reasons, or medical treatment), you may continue to receive certain payments like the Farm Household Allowance for a limited time (generally up to 6 weeks) [Source 3]. For Carer Allowance, you may receive payments for the first 6 weeks if you travel with the person you care for, or until you exhaust your breaks from caring if you travel without them [Source 4].\n\n4. **Reporting Obligations**: You must notify Centrelink within 14 days if you or the person you care for goes overseas [Source 4][Source 7].\n\nIt's important to check your specific payment type and circumstances, as different rules may apply.",
+      "latencyMs": {
+        "retrieve": 307,
+        "generate": 5106,
+        "total": 5413
+      },
+      "usage": {
+        "prompt_tokens": 2114,
+        "completion_tokens": 287,
+        "total_tokens": 2401,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          1,
+          3,
+          4,
+          7
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": true,
+        "recall": 0.3333333333333333,
+        "firstRank": 3,
+        "reciprocalRank": 0.3333333333333333
+      },
+      "judge": {
+        "contextSufficiency": 2,
+        "faithfulness": 3,
+        "relevance": 4,
+        "completeness": 2,
+        "abstained": false,
+        "unsupportedClaims": [
+          "Short-term travel means less than 28 days in a 12-month period.",
+          "Your payment may continue for temporary travel under 28 days in general.",
+          "You must notify Centrelink within 14 days if you or the person you care for goes overseas [presented as a general rule rather than specific to Carer Allowance]."
+        ],
+        "factRecall": 0.4,
+        "facts": [
+          {
+            "fact": "Travelling or moving overseas can affect Centrelink payments and concession cards; some stop while you are travelling or when you move.",
+            "covered": true
+          },
+          {
+            "fact": "You must continue to meet the normal eligibility (qualification) rules at all times to keep getting your payment or concession card while outside Australia.",
+            "covered": false
+          },
+          {
+            "fact": "You may need to tell Centrelink you are leaving Australia and how long you are going for; you can do this online via myGov or by phone.",
+            "covered": true
+          },
+          {
+            "fact": "The rules differ by payment (e.g. Age Pension may be paid for the whole time you're overseas, Carer Payment for up to 6 weeks, JobSeeker Payment stops on departure unless travelling for an approved reason).",
+            "covered": false
+          },
+          {
+            "fact": "If you go to a country with an international social security agreement, your payment may continue or you may be able to claim a payment from that country.",
+            "covered": false
+          }
+        ],
+        "rationale": "The retrieved sources are too narrow and payment-specific to fully answer the broad question, so key general rules are missing. The answer stays on topic but overgeneralises from specific payment pages, especially the 28-day and 14-day rules, and omits important points about ongoing eligibility and international agreements.",
+        "usage": {
+          "prompt_tokens": 2752,
+          "completion_tokens": 361,
+          "total_tokens": 3113,
+          "prompt_tokens_details": {
+            "cached_tokens": 1792,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 3
+    },
+    {
+      "id": "sa-130",
+      "category": "Going Overseas",
+      "question": "How long can I travel overseas and still get my payment?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "general/when-and-how-to-tell-us-about-overseas-travel-if-you-get-disability-support-pension.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/what-approved-reasons-for-travel-overseas-are-if-you-get-jobseeker-payment.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/travel-outside-australia-rules-for-disability-support-pension.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/travel-outside-australia-rules-for-disability-support-pension.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/travel-outside-australia-rules-for-carer-allowance.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/travel-outside-australia-rules-for-mobility-allowance.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/travel-outside-australia-rules-for-carer-payment.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/before-you-leave-australia.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "The duration you can travel overseas while still receiving your payment depends on the specific payment type you are receiving from Centrelink. Here are the key details for different payments:\n\n1. **Disability Support Pension (DSP)**:\n   - You can receive DSP for up to **28 days** in a 12-month period while overseas.\n   - If you meet certain conditions (e.g., studying full-time outside Australia, being severely disabled and living with a family member posted overseas, or having a travel-specific medical assessment), you may be eligible to receive DSP for **more than 28 days** [Source 3][Source 4].\n\n2. **JobSeeker Payment**:\n   - You can receive JobSeeker Payment while overseas for an **approved reason** for a maximum of **6 weeks**. Approved reasons include attending a family crisis, humanitarian reasons, or obtaining medical treatment not available in Australia [Source 2].\n\n3. **Carer Allowance and Carer Payment**:\n   - If you travel with the person you care for, you can receive Carer Allowance or Carer Payment for up to **6 weeks**. If you travel without the person you care for, the payment lasts for either **6 weeks** or until you exhaust your breaks from caring, whichever comes first [Source 5][Source 7].\n\n4. **Mobility Allowance**:\n   - You can receive Mobility Allowance for up to **6 weeks** while overseas, provided you continue to meet the activity test requirements for your main payment [Source 6].\n\nIn all cases, you must inform Centrelink about your travel plans and provide any required supporting documents before you leave Australia to avoid your payment being stopped.",
+      "latencyMs": {
+        "retrieve": 283,
+        "generate": 8752,
+        "total": 9035
+      },
+      "usage": {
+        "prompt_tokens": 2025,
+        "completion_tokens": 345,
+        "total_tokens": 2370,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": true,
+        "recall": 0.6666666666666666,
+        "firstRank": 3,
+        "reciprocalRank": 0.3333333333333333
+      },
+      "judge": {
+        "contextSufficiency": 2,
+        "faithfulness": 4,
+        "relevance": 4,
+        "completeness": 2,
+        "abstained": false,
+        "unsupportedClaims": [
+          "For JobSeeker Payment, the answer states a maximum of 6 weeks generally, but the source says approved travel will generally be 2-3 weeks and the maximum is 6 weeks.",
+          "For Carer Payment, the answer says if you travel without the person you care for, payment lasts for either 6 weeks or until breaks from caring are exhausted, but the provided source excerpt does not include that rule for Carer Payment."
+        ],
+        "factRecall": 0.4,
+        "facts": [
+          {
+            "fact": "How long you can be paid overseas depends on which payment you get.",
+            "covered": true
+          },
+          {
+            "fact": "Age Pension may be paid for the whole time you're outside Australia, but after 26 weeks the rate depends on how long you were an Australian resident between 16 and Age Pension age (35 years for an unchanged rate in most cases).",
+            "covered": false
+          },
+          {
+            "fact": "Disability Support Pension can be paid for up to a total of 28 days in a rolling 12 month period for temporary travel (with some exceptions).",
+            "covered": true
+          },
+          {
+            "fact": "Carer Payment can be paid for up to 6 weeks of temporary travel (longer in some cases such as an agreement country or full time Australian study overseas).",
+            "covered": false
+          },
+          {
+            "fact": "JobSeeker Payment stops when you depart unless you are travelling for an approved reason.",
+            "covered": false
+          }
+        ],
+        "rationale": "The retrieved sources are insufficient to fully answer the broad question because they cover only some payment types and omit key ones like Age Pension. The answer is mostly grounded in the excerpts, but it overgeneralises some payment rules and misses important conditions and payment types.",
+        "usage": {
+          "prompt_tokens": 2704,
+          "completion_tokens": 359,
+          "total_tokens": 3063,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 3.3333333333333335
+    },
+    {
+      "id": "sa-131",
+      "category": "Going Overseas",
+      "question": "What are the portability rules for pensions?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "general/forms-title-for-individuals.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/general-medical-rules-for-disability-support-pension.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/centrelink-forms-for-individuals.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/reviews-for-age-pension.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "pensions/how-much-age-pension-you-can-get.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/how-your-variable-income-may-impact-your-centrelink-payment.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "documents/sites--default--files--2025-12--co029-2601.pdf.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "pensions/assets-test-for-disability-support-pension.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "The provided sources do not contain specific information regarding the portability rules for pensions, such as how pensions can be received while living overseas or any conditions that apply to maintaining eligibility while abroad. \n\nTypically, portability rules can vary based on the type of pension (e.g., Age Pension, Disability Support Pension) and the individual's circumstances. For detailed information on portability rules, including any potential impacts on payments when moving overseas, you may need to refer to the official Services Australia website or contact them directly for guidance. \n\nIf you have any other questions or need information on a different topic, feel free to ask!",
+      "latencyMs": {
+        "retrieve": 468,
+        "generate": 2401,
+        "total": 2869
+      },
+      "usage": {
+        "prompt_tokens": 2151,
+        "completion_tokens": 120,
+        "total_tokens": 2271,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [],
+        "hasCitation": false,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": false,
+        "recall": 0,
+        "firstRank": null,
+        "reciprocalRank": 0
+      },
+      "judge": {
+        "contextSufficiency": 1,
+        "faithfulness": 4,
+        "relevance": 4,
+        "completeness": 1,
+        "abstained": true,
+        "unsupportedClaims": [
+          "Portability rules can vary based on the type of pension and the individual's circumstances."
+        ],
+        "factRecall": 0,
+        "facts": [
+          {
+            "fact": "Age Pension may be paid for the whole time you're outside Australia, even if you leave to live in another country.",
+            "covered": false
+          },
+          {
+            "fact": "For Age Pension, after 6 weeks overseas the Pension Supplement drops to the basic rate, the Energy Supplement stops and the Pensioner Concession Card is cancelled.",
+            "covered": false
+          },
+          {
+            "fact": "After 26 weeks overseas, the pension rate depends on how long you were an Australian resident between 16 and Age Pension age: 35 years or more usually means no change; less than 35 years gives a proportionally lower rate (e.g. 10 years = 10/35ths).",
+            "covered": false
+          },
+          {
+            "fact": "Disability Support Pension is generally limited to 28 days of temporary overseas travel in a 12 month period and stops if you leave to live in another country, unless an exception applies (e.g. terminally ill, severe disability with travel-specific medical assessment, agreement country).",
+            "covered": false
+          },
+          {
+            "fact": "If you leave within 2 years of returning to Australia to live and started getting the pension after you returned, your pension may stop (unless travelling to a social security agreement country).",
+            "covered": false
+          }
+        ],
+        "rationale": "The retrieved sources do not provide the portability rules needed to answer the question, so context sufficiency is very poor. The answer appropriately abstains, but it adds a general claim about portability varying by pension type and circumstances that is not supported by the provided sources.",
+        "usage": {
+          "prompt_tokens": 2670,
+          "completion_tokens": 354,
+          "total_tokens": 3024,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 3
+    },
+    {
+      "id": "sa-132",
+      "category": "Going Overseas",
+      "question": "Do I need to tell Centrelink before I travel overseas?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "centrelink/centrelink-online-account-help-travelling-outside-australia.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "pensions/when-and-how-to-tell-us-about-overseas-travel-if-you-get-age-pension.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/travel-outside-australia-rules-for-carer-payment.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/travel-outside-australia-rules-for-low-income-health-care-card.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/when-and-how-to-tell-us-about-overseas-travel-if-you-get-carer-allowance.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/when-and-how-to-tell-us-about-overseas-travel-if-you-get-jobseeker-payment.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/change-circumstances-while-getting-mobility-allowance.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/most-useful-information-for-retirement-years.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "Yes, you need to tell Centrelink before you travel overseas. This requirement applies to various payments, including Age Pension, Carer Payment, Carer Allowance, and JobSeeker Payment. \n\nHere are the key points:\n\n1. **Age Pension**: You must inform Centrelink if you are leaving Australia, regardless of the duration of your trip. This includes situations where you or the person you care for are traveling separately or together but will spend time apart during the trip [Source 2][Source 8].\n\n2. **Carer Payment and Carer Allowance**: If you receive these payments, you should notify Centrelink about your travel plans, even if the travel is less than 6 weeks [Source 2][Source 5].\n\n3. **JobSeeker Payment**: You are required to inform Centrelink if you are leaving Australia [Source 6].\n\n4. **Low Income Health Care Card**: You must also notify Centrelink if you will be away for more than 6 weeks or if you are going to live in another country [Source 4].\n\nTo report your travel plans, you can use your Centrelink online account linked to myGov, or if you don’t have access to that, you can call Centrelink or visit a service center [Source 1][Source 4][Source 6].",
+      "latencyMs": {
+        "retrieve": 322,
+        "generate": 7237,
+        "total": 7559
+      },
+      "usage": {
+        "prompt_tokens": 2207,
+        "completion_tokens": 273,
+        "total_tokens": 2480,
+        "prompt_tokens_details": {
+          "cached_tokens": 2176,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          8
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": true,
+        "recall": 0.6666666666666666,
+        "firstRank": 2,
+        "reciprocalRank": 0.5
+      },
+      "judge": {
+        "contextSufficiency": 4,
+        "faithfulness": 3,
+        "relevance": 5,
+        "completeness": 4,
+        "abstained": false,
+        "unsupportedClaims": [
+          "Age Pension: 'regardless of the duration of your trip' is not supported by the sources provided.",
+          "Age Pension section includes 'the person you care for' and travelling separately/together-spend-time-apart conditions, which in Source 2 apply to Carer Payment/Carer Allowance for an Age Pension customer, not to Age Pension recipients generally.",
+          "Carer Payment and Carer Allowance: 'even if the travel is less than 6 weeks' is not supported for both payments from the provided sources; Source 2 states this for carers of an Age Pension customer, not generally, and Source 5 excerpt does not show that rule."
+        ],
+        "factRecall": 0.4,
+        "facts": [
+          {
+            "fact": "Generally yes: you may need to tell Centrelink you are leaving Australia and how long you're going for, so you are paid correctly; requirements vary by payment.",
+            "covered": true
+          },
+          {
+            "fact": "You can tell Centrelink online through your Centrelink online account linked to myGov, or by phone (or at a service centre).",
+            "covered": true
+          },
+          {
+            "fact": "Age Pension recipients must tell Centrelink if, for example, they are going to live in another country or will be away for more than 6 weeks (including cruises into international waters).",
+            "covered": false
+          },
+          {
+            "fact": "JobSeeker Payment and Disability Support Pension recipients should always tell Centrelink if they are leaving Australia.",
+            "covered": false
+          },
+          {
+            "fact": "Carer Payment recipients must tell Centrelink within 14 days if either they or the person they care for goes overseas.",
+            "covered": false
+          }
+        ],
+        "rationale": "The answer is on-topic and mostly useful, but it overstates or misattributes several conditions, especially by applying carer-specific Age Pension rules to Age Pension recipients generally. It also misses important payment-specific details present in the reference facts, such as the Age Pension 6-week/live-overseas condition and the Carer Payment 14-day rule.",
+        "usage": {
+          "prompt_tokens": 2813,
+          "completion_tokens": 419,
+          "total_tokens": 3232,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 4
+    },
+    {
+      "id": "sa-133",
+      "category": "Aged Care",
+      "question": "What aged care services are available?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "general/changes-to-your-circumstances-and-aged-care-costs.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "aged-care/aged-care-specialist-officer-my-aged-care-face-to-face-services.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "aged-care/aged-care-specialist-officer-my-aged-care-face-to-face-services.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/ac010.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/providing-aged-care.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/finding-other-help-when-youre-living-with-disability.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/software-for-aged-care-online-claiming.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/our-staff-can-help-you-with-your-aged-care-matters.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "Aged care services available include:\n\n1. **Residential Care**: This service provides accommodation and care for older individuals who can no longer live independently.\n\n2. **Home Care**: This service allows older individuals to receive care in their own homes, which can include assistance with daily activities and personal care.\n\n3. **Multi-Purpose Services**: These services combine aged care and health services, providing a range of support options tailored to individual needs.\n\n4. **Support at Home Program**: Starting from 1 November 2025, this program will replace the Home Care Packages Program and Short-Term Restorative Care Programme. It aims to provide upfront supports for care recipients to maintain their independence, such as assistive technology and home modifications [Source 5].\n\nFor more detailed information about these services, you can contact the Aged Care line or visit the My Aged Care website [Source 1][Source 3].",
+      "latencyMs": {
+        "retrieve": 283,
+        "generate": 2837,
+        "total": 3120
+      },
+      "usage": {
+        "prompt_tokens": 2044,
+        "completion_tokens": 186,
+        "total_tokens": 2230,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          1,
+          3,
+          5
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": true,
+        "recall": 0.6666666666666666,
+        "firstRank": 4,
+        "reciprocalRank": 0.25
+      },
+      "judge": {
+        "contextSufficiency": 2,
+        "faithfulness": 3,
+        "relevance": 5,
+        "completeness": 3,
+        "abstained": false,
+        "unsupportedClaims": [
+          "Residential Care provides accommodation and care for older individuals who can no longer live independently.",
+          "Home Care includes assistance with daily activities and personal care.",
+          "Multi-Purpose Services combine aged care and health services, providing a range of support options tailored to individual needs."
+        ],
+        "factRecall": 0.2,
+        "facts": [
+          {
+            "fact": "Aged care services include Residential care, Home care and Multi Purpose Services.",
+            "covered": true
+          },
+          {
+            "fact": "Residential aged care is for older Australians who can no longer live independently at home.",
+            "covered": false
+          },
+          {
+            "fact": "Care at home is for older Australians who need care to remain living independently at home; from 1 November 2025 the Support at Home Program replaced the Home Care Packages Program and Short-Term Restorative Care Programme.",
+            "covered": false
+          },
+          {
+            "fact": "Transition care is for older Australians who need a different care approach to residential or support at home services.",
+            "covered": false
+          },
+          {
+            "fact": "Aged Care Specialist Officers (My Aged Care face-to-face services) can give in-depth information on the different types of aged care services and refer you for an aged care assessment.",
+            "covered": false
+          }
+        ],
+        "rationale": "The retrieved sources only clearly list Residential care, Home care, Multi Purpose Services, and the Support at Home reform, so they are not sufficient for a full overview of available aged care services. The answer is relevant, but it adds descriptive details about what residential, home, and multi-purpose services do that are not stated in the sources, and it omits transition care and ACSO guidance mentioned in the reference facts.",
+        "usage": {
+          "prompt_tokens": 2555,
+          "completion_tokens": 340,
+          "total_tokens": 2895,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 3.6666666666666665
+    },
+    {
+      "id": "sa-134",
+      "category": "Aged Care",
+      "question": "What is a Home Care Package?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "general/providing-care-home.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/before-making-home-care-package-claim.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/claim-home-care-package-subsidy.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/using-aged-care-provider-portal.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/using-aged-care-provider-portal.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/claim-home-care-package-subsidy.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/manage-home-care-departures.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/providing-aged-care.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "A Home Care Package is a government-funded program designed to provide support services to older Australians who wish to remain living independently in their own homes. The program offers a range of services tailored to the individual needs of care recipients, which can include personal care, domestic assistance, and nursing services.\n\nHowever, it's important to note that the Home Care Packages Program will be replaced by the Support at Home Program starting from 1 November 2025. This new program aims to enhance the support provided to older Australians, focusing on maintaining their independence through various services, including assistive technology and home modifications [Source 1][Source 8]. \n\nFor care recipients to access a Home Care Package, they must undergo two assessments: an Aged Care Assessment Team (ACAT) assessment to determine their care needs and an assessment to calculate their contribution towards the costs of care [Source 2].",
+      "latencyMs": {
+        "retrieve": 264,
+        "generate": 2909,
+        "total": 3173
+      },
+      "usage": {
+        "prompt_tokens": 2025,
+        "completion_tokens": 175,
+        "total_tokens": 2200,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [
+          1,
+          2,
+          8
+        ],
+        "hasCitation": true,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": true,
+        "recall": 1,
+        "firstRank": 1,
+        "reciprocalRank": 1
+      },
+      "judge": {
+        "contextSufficiency": 3,
+        "faithfulness": 3,
+        "relevance": 5,
+        "completeness": 3,
+        "abstained": false,
+        "unsupportedClaims": [
+          "The program offers a range of services tailored to the individual needs of care recipients, which can include personal care, domestic assistance, and nursing services.",
+          "The Home Care Package is described as a government-funded program; the sources support government funding/subsidy but not this exact characterization or scope of services.",
+          "The Support at Home Program 'aims to enhance the support provided' is not stated in the sources."
+        ],
+        "factRecall": 0.5,
+        "facts": [
+          {
+            "fact": "A Home Care Package was government-subsidised home care for older people to help them remain living independently at home.",
+            "covered": true
+          },
+          {
+            "fact": "Recipients needed two assessments: an Aged Care Assessment Team (ACAT) assessment of care needs, and an aged care calculation of cost of care to work out how much they pay.",
+            "covered": true
+          },
+          {
+            "fact": "Fees generally included a basic daily fee paid by everyone and an income-tested care fee for people who can afford to pay, based on income.",
+            "covered": false
+          },
+          {
+            "fact": "From 1 November 2025 the Support at Home program replaced the Home Care Packages Program (final monthly Home Care Package claim was October 2025).",
+            "covered": false
+          }
+        ],
+        "rationale": "The answer addresses the question and correctly mentions the two assessments and the 1 November 2025 replacement, but it adds service examples and evaluative wording not supported by the retrieved excerpts. It also omits fee details and the final-claim timing, so coverage is only partial.",
+        "usage": {
+          "prompt_tokens": 2512,
+          "completion_tokens": 327,
+          "total_tokens": 2839,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 3.6666666666666665
+    },
+    {
+      "id": "sa-135",
+      "category": "Aged Care",
+      "question": "How does the aged care means test work?",
+      "mode": "hybrid+graph",
+      "sources": [
+        {
+          "file": "general/choosing-between-carer-payment-and-age-pension.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/providing-aged-care.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/our-staff-can-help-you-with-your-aged-care-matters.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/ac001.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "payments/who-can-get-carer-allowance.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "aged-care/aged-care-provider-portal.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/health-professionals-contact-information.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        },
+        {
+          "file": "general/getting-aged-care-services.md",
+          "pageStart": 1,
+          "pageEnd": 1
+        }
+      ],
+      "answer": "The aged care means test is used to assess an individual's financial situation to determine their eligibility for government-funded aged care services and the level of contribution they may need to make towards their care costs. Here are the key components of the means test:\n\n1. **Income Test**: This assesses the income of the individual seeking aged care. It includes various sources of income such as wages, pensions, and investment earnings. The results of this test help determine how much the individual will need to contribute towards their care.\n\n2. **Assets Test**: This evaluates the assets owned by the individual, including property, savings, and investments. The value of these assets is considered when calculating the individual's financial capacity to pay for aged care services.\n\n3. **Thresholds**: There are specific thresholds set for both income and assets that determine whether an individual is eligible for government assistance and how much they will need to contribute. If an individual's income or assets exceed these thresholds, they may be required to pay more for their care.\n\n4. **Review Process**: The means test may be reviewed periodically to ensure that the individual's financial situation has not changed significantly. This is important for maintaining eligibility for support and adjusting contributions as necessary.\n\n5. **Reporting Obligations**: Individuals receiving aged care services must report any changes in their financial circumstances that could affect their means test results.\n\nFor more detailed information on the specific thresholds and how to apply the means test, individuals can refer to the relevant aged care resources or contact aged care services directly. \n\nIf you need more specific details about the thresholds or the process, please let me know!",
+      "latencyMs": {
+        "retrieve": 297,
+        "generate": 4670,
+        "total": 4967
+      },
+      "usage": {
+        "prompt_tokens": 2026,
+        "completion_tokens": 322,
+        "total_tokens": 2348,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "audio_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "audio_tokens": 0,
+          "accepted_prediction_tokens": 0,
+          "rejected_prediction_tokens": 0
+        }
+      },
+      "citations": {
+        "cited": [],
+        "hasCitation": false,
+        "invalidCitations": []
+      },
+      "retrieval": {
+        "hit": false,
+        "recall": 0,
+        "firstRank": null,
+        "reciprocalRank": 0
+      },
+      "judge": {
+        "contextSufficiency": 1,
+        "faithfulness": 1,
+        "relevance": 3,
+        "completeness": 1,
+        "abstained": false,
+        "unsupportedClaims": [
+          "The means test assesses eligibility for government-funded aged care services and the level of contribution payable.",
+          "It includes income sources such as wages, pensions, and investment earnings.",
+          "It evaluates assets including property, savings, and investments.",
+          "There are specific income and asset thresholds that determine assistance and contribution levels.",
+          "The means test is reviewed periodically to check for significant financial changes.",
+          "People must report changes in financial circumstances that could affect means test results.",
+          "The answer implies how the aged care means test works in general, but the sources do not explain the process."
+        ],
+        "factRecall": 0,
+        "facts": [
+          {
+            "fact": "Services Australia does an 'aged care calculation of your cost of care' to tell you how much you can expect to contribute towards your aged care costs.",
+            "covered": false
+          },
+          {
+            "fact": "If you get a relevant income support payment from Services Australia or DVA, they may already have your financial details; otherwise you provide them using a form (SA457 for residential aged care, SA456 for Support at Home).",
+            "covered": false
+          },
+          {
+            "fact": "In home care, the income-tested care fee is worked out based on the care recipient's income; residential care involves means tested care fees and contributions.",
+            "covered": false
+          },
+          {
+            "fact": "You must report changes to your circumstances within 28 days because they can change how much you contribute; increases apply from the next quarter for home care, or from the review/notification date for aged care homes.",
+            "covered": false
+          }
+        ],
+        "rationale": "The retrieved sources do not contain enough information to explain how the aged care means test works, beyond a brief mention of means test assessments and aged care costs. The answer gives generic, plausible statements about income, assets, thresholds, reviews, and reporting, but these claims are not supported by the provided sources and it misses all reference facts.",
+        "usage": {
+          "prompt_tokens": 2686,
+          "completion_tokens": 391,
+          "total_tokens": 3077,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "audio_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0,
+            "audio_tokens": 0,
+            "accepted_prediction_tokens": 0,
+            "rejected_prediction_tokens": 0
+          }
+        }
+      },
+      "quality": 1.6666666666666667
+    }
+  ]
+}
