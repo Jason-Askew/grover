@@ -32,6 +32,10 @@ node grover.js serve 8080     # custom port
 
 # Index statistics
 node grover.js stats
+
+# Evaluate RAG quality on a question set (see eval/README.md)
+node grover.js eval run --index ServicesAustralia --label baseline
+node grover.js eval compare eval/results/<a>.json eval/results/<b>.json
 ```
 
 ### Docker
@@ -60,7 +64,7 @@ docker compose exec postgres psql -U grover -d grover -c "SELECT count(*) FROM c
 
 The Docker image uses Node 22 (bookworm-slim) with Python 3 + pymupdf. Docker Compose runs three services: `postgres` (ruvector-postgres with HNSW + graph extensions), `keycloak` (OIDC auth on PostgreSQL), and `grover` (the app). All persistence is in PostgreSQL; the `./index` volume is only used for batch temp files during ingest.
 
-There is no build step, no linter, and no test suite configured.
+There is no build step, no linter, and no test suite configured. Quality is measured with the eval harness (`node grover.js eval`, see `eval/README.md`): run it before and after changes to retrieval, chunking, prompts or models and compare.
 
 ## Environment Variables
 
@@ -69,6 +73,8 @@ There is no build step, no linter, and no test suite configured.
 - `OPENAI_API_KEY` — Required for RAG (`ask`, `interactive`, `serve`). Any OpenAI-compatible API works.
 - `OPENAI_BASE_URL` — Override API endpoint (default: `https://api.openai.com/v1`)
 - `LLM_MODEL` — Override model (default: `gpt-4o-mini`)
+- `CONTEXT_MODE` — `chunks` (default: top-k chunks go to the LLM) or `pages` (whole pages of the top results, long documents as windows around hits; see `src/retrieval/expand.js`)
+- `EVAL_JUDGE_MODEL` — Model that grades answers in `grover.js eval` (default: `LLM_MODEL`; use a stronger model)
 - `KEYCLOAK_URL` — Keycloak server URL (enables OIDC authentication when set)
 - `KEYCLOAK_PUBLIC_URL` — Browser-facing Keycloak URL (defaults to `KEYCLOAK_URL`; in Docker, set to `http://localhost:8080` while `KEYCLOAK_URL` uses the internal service name)
 - `KEYCLOAK_REALM` — Keycloak realm name (default: `grover`)

@@ -25,6 +25,9 @@ const KEYCLOAK_ADMIN_USER = process.env.KEYCLOAK_ADMIN_USER || 'admin';
 const KEYCLOAK_ADMIN_PASSWORD = process.env.KEYCLOAK_ADMIN_PASSWORD || 'admin';
 const CORS_ORIGIN = process.env.CORS_ORIGIN || '';
 
+// Context sent to the LLM: 'chunks' (top-k chunks) or 'pages' (whole pages of the top results)
+const CONTEXT_MODE = process.env.CONTEXT_MODE === 'pages' ? 'pages' : 'chunks';
+
 function resolveIndex(name) {
   const indexDir = path.join(INDEX_DIR, name);
   return {
@@ -62,6 +65,6 @@ module.exports = {
   LLM_API_KEY, LLM_BASE_URL, LLM_MODEL, POLLY_REGION, POLLY_VOICE, POLLY_ENGINE,
   KEYCLOAK_URL, KEYCLOAK_REALM, KEYCLOAK_CLIENT_ID, AUTH_SESSION_TTL,
   KEYCLOAK_PUBLIC_URL, KEYCLOAK_ADMIN_USER, KEYCLOAK_ADMIN_PASSWORD,
-  CORS_ORIGIN,
+  CORS_ORIGIN, CONTEXT_MODE,
   resolveIndex, listIndexes, listIndexesPg,
 };

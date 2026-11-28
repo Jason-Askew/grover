@@ -7,6 +7,7 @@ const { LLM_MODEL, LLM_BASE_URL, POLLY_REGION, POLLY_VOICE, POLLY_ENGINE, CORS_O
 const { initDb, closePool } = require('../persistence/db');
 const { loadIndex } = require('../persistence/index-persistence');
 const { retrieve } = require('../retrieval/retrieve');
+const { joinChunks } = require('../retrieval/expand');
 const { ragAnswer, ragAnswerStream } = require('../llm/rag');
 const { FeedbackIndex } = require('../memory/feedback-index');
 const { ChatManager } = require('../memory/chat-manager');
@@ -321,7 +322,7 @@ async function serve(port = 3000, indexName = null) {
       const chunks = currentIndex.records.filter(r => r.file === file);
       if (chunks.length === 0) { res.writeHead(404, { 'Content-Type': 'application/json' }); res.end(JSON.stringify({ error: 'Document not found' })); return; }
       chunks.sort((a, b) => a.chunk - b.chunk);
-      const text = chunks.map(c => c.text).join('\n\n');
+      const text = joinChunks(chunks);
       const meta = { file, url: chunks[0].url || '', title: chunks[0].title || file, chunks: chunks.length };
       res.writeHead(200, { 'Content-Type': 'application/json' });
       res.end(JSON.stringify({ meta, text }));

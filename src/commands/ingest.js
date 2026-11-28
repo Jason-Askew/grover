@@ -62,8 +62,7 @@ async function ingest(indexName = null) {
  */
 async function ingestInProcess(allFiles, docsDir) {
   const rv = require('ruvector');
-  const { extractPdfText, chunkPages } = require('../utils/pdf');
-  const { parseMarkdown, chunkText } = require('../utils/markdown');
+  const { loadDocumentChunks } = require('../utils/document-chunks');
 
   await rv.initOnnxEmbedder();
   const dim = await rv.getDimension();
@@ -74,27 +73,11 @@ async function ingestInProcess(allFiles, docsDir) {
   for (let i = 0; i < allFiles.length; i++) {
     const filePath = allFiles[i];
     const relPath = path.relative(docsDir, filePath);
-    const isMd = filePath.toLowerCase().endsWith('.md');
-
     try {
       const mtime = fs.statSync(filePath).mtimeMs;
-      let chunks, numPages, url = '', title = '';
-
-      if (isMd) {
-        const md = parseMarkdown(filePath);
-        const allText = md.pages.map(p => p.text).join(' ').trim();
-        if (allText.length < 20) { errors++; continue; }
-        chunks = chunkText(allText);
-        numPages = 1;
-        url = md.url || '';
-        title = md.title || '';
-      } else {
-        const pdf = extractPdfText(filePath);
-        const allText = pdf.pages.map(p => p.text).join(' ').trim();
-        if (allText.length < 20) { errors++; continue; }
-        chunks = chunkPages(pdf.pages);
-        numPages = pdf.numPages;
-      }
+      const doc = loadDocumentChunks(filePath, relPath);
+      if (!doc) { errors++; continue; }
+      const { chunks, numPages, url, title } = doc;
 
       for (let j = 0; j < chunks.length; j++) {
         const result = await rv.embed(chunks[j].text);
@@ -104,7 +87,7 @@ async function ingestInProcess(allFiles, docsDir) {
           id: `${relPath}::chunk${j}`,
           file: relPath, chunk: j, totalChunks: chunks.length,
           pages: numPages, pageStart: chunks[j].pageStart, pageEnd: chunks[j].pageEnd,
-          preview: chunks[j].text.slice(0, 200), text: chunks[j].text,
+          preview: chunks[j].raw.slice(0, 200), text: chunks[j].text,
           mtime, embedding,
         };
         if (url) record.url = url;

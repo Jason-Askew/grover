@@ -1,12 +1,14 @@
 const rv = require('ruvector');
 const db = require('../persistence/db');
 const { rewriteQuery } = require('../llm/query-rewrite');
+const { CONTEXT_MODE } = require('../config');
+const { expandToPages } = require('./expand');
 
 /**
  * Retrieve relevant chunks using PostgreSQL HNSW + BM25 hybrid search.
  * Replaces the old file-based HNSW/brute-force + in-memory graph expansion.
  */
-async function retrieve(query, index, { k = 5, graphMode = true, memory = null, indexName = null } = {}) {
+async function retrieve(query, index, { k = 5, graphMode = true, memory = null, indexName = null, context = CONTEXT_MODE } = {}) {
   const searchQuery = await rewriteQuery(query, memory);
 
   const result = await rv.embed(searchQuery);
@@ -80,14 +82,14 @@ async function retrieve(query, index, { k = 5, graphMode = true, memory = null, 
     vectorScore: r.distance,
   }));
 
-  const mode = 'hybrid+graph';
+  const toContext = results => (context === 'pages' ? expandToPages(results, index) : results);
 
   if (graphMode && index && index.graph) {
     const { results, path } = index.graph.expandResults(parsed, index.records, k);
-    return { results, path, mode, queryVec };
+    return { results: toContext(results), path, mode: `hybrid+graph${context === 'pages' ? '+pages' : ''}`, queryVec };
   }
 
-  return { results: parsed.slice(0, k), path: null, mode: 'hybrid', queryVec };
+  return { results: toContext(parsed.slice(0, k)), path: null, mode: `hybrid${context === 'pages' ? '+pages' : ''}`, queryVec };
 }
 
 module.exports = { retrieve };

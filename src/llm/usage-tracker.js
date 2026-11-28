@@ -4,6 +4,7 @@ const MODEL_PRICING = {
   'gpt-4o-mini':  { input: 0.00015, output: 0.0006 },
   'gpt-4o':       { input: 0.0025,  output: 0.01 },
   'gpt-4-turbo':  { input: 0.01,    output: 0.03 },
+  'gpt-5.4-mini': { input: 0.00075, output: 0.0045 },  // per 1K tokens; OpenAI model page, Nov 2026
 };
 
 class UsageTracker {

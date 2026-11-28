@@ -38,7 +38,7 @@ function chunkText(text, maxChars = 1000, overlap = 200) {
   if (cleaned.length < 20) return [];
 
   if (cleaned.length <= maxChars) {
-    return [{ text: cleaned, pageStart: 1, pageEnd: 1 }];
+    return [{ text: cleaned, pageStart: 1, pageEnd: 1, start: 0 }];
   }
 
   const chunks = [];
@@ -47,7 +47,7 @@ function chunkText(text, maxChars = 1000, overlap = 200) {
     const end = findChunkEnd(cleaned, start, maxChars);
     const slice = cleaned.slice(start, end).trim();
     if (slice.length >= 20) {
-      chunks.push({ text: slice, pageStart: 1, pageEnd: 1 });
+      chunks.push({ text: slice, pageStart: 1, pageEnd: 1, start });
     }
     if (end >= cleaned.length) break;
     const newStart = end - overlap;
